@@ -1,0 +1,81 @@
+Reference,Value,Footprint,MPN
+C1,100nF,Capacitor_SMD:C_0603_1608Metric,
+C13,100nF,Capacitor_SMD:C_0603_1608Metric,
+C14,100nF,Capacitor_SMD:C_0603_1608Metric,
+C3,100nF,Capacitor_SMD:C_0603_1608Metric,
+C5,100nF,Capacitor_SMD:C_0603_1608Metric,
+C7,100nF,Capacitor_SMD:C_0603_1608Metric,
+C8,100nF,Capacitor_SMD:C_0603_1608Metric,
+C9,100nF,Capacitor_SMD:C_0603_1608Metric,
+C11,100nF reset RC,Capacitor_SMD:C_0603_1608Metric,
+R15,10k card-detect pull-up,Resistor_SMD:R_0603_1608Metric,
+R19,10k pull-up,Resistor_SMD:R_0603_1608Metric,
+R20,10k pull-up,Resistor_SMD:R_0603_1608Metric,
+R21,10k pull-up,Resistor_SMD:R_0603_1608Metric,
+R4,10k pull-up,Resistor_SMD:R_0603_1608Metric,
+R5,10k pull-up,Resistor_SMD:R_0603_1608Metric,
+R6,10k pull-up,Resistor_SMD:R_0603_1608Metric,
+R3,10k reset pull-up,Resistor_SMD:R_0603_1608Metric,
+C10,10uF,Capacitor_SMD:C_0603_1608Metric,
+C2,10uF,Capacitor_SMD:C_0603_1608Metric,
+C4,10uF,Capacitor_SMD:C_0603_1608Metric,
+C6,10uF,Capacitor_SMD:C_0603_1608Metric,
+R16,1k LED resistor,Resistor_SMD:R_0603_1608Metric,
+R17,1k LED resistor,Resistor_SMD:R_0603_1608Metric,
+R18,1k LED resistor,Resistor_SMD:R_0603_1608Metric,
+R10,22R series (if needed),Resistor_SMD:R_0603_1608Metric,
+R11,22R series (if needed),Resistor_SMD:R_0603_1608Metric,
+R12,22R series (if needed),Resistor_SMD:R_0603_1608Metric,
+R13,22R series (if needed),Resistor_SMD:R_0603_1608Metric,
+R14,22R series (if needed),Resistor_SMD:R_0603_1608Metric,
+R9,22R series (if needed),Resistor_SMD:R_0603_1608Metric,
+J8,"3.5mm jack SJ-3523-SMT (stock position [DONOR], verify pads)",Connector_Audio:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal,SJ-3523-SMT
+R7,4.7k I2C pull-up,Resistor_SMD:R_0603_1608Metric,
+R8,4.7k I2C pull-up,Resistor_SMD:R_0603_1608Metric,
+C12,47uF motor bulk,Capacitor_SMD:C_0805_2012Metric,
+R1,5.1k Rd (sink),Resistor_SMD:R_0603_1608Metric,
+R2,5.1k Rd (sink),Resistor_SMD:R_0603_1608Metric,
+U2,"BQ25895RTWR charger/power-path, VREG prog to 4.45V",Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm,BQ25895RTWR
+U4,BQ27220YZFR fuel gauge CEDV — custom 4.45V profile reqd,,"BQ27220YZFR (candidate, see README)"
+U10,Backlight CC boost ~15-40V TBD [DONOR V/I],,
+J2,Battery connector [DONOR type/pinout: B+/B-/NTC/ID?],,
+J6,Controls FPC [DONOR pinout],,
+J7,DM3AT-SF-PEJM5 microSD push-push,Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5,DM3AT-SF-PEJM5
+U14,DRV8833PWPR dual H-bridge,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,DRV8833PWPR
+J12,Debug UART header,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,
+J5,Display FPC [DONOR type/pitch/pins/lanes],,
+U16,ES8388 I2S codec + HP amp (MCLK TBD vs module),Package_SO:SSOP-28_5.3x10.2mm_P0.65mm,ES8388
+U17,ES8388 internal HP amp — ext amp only if needed TBD,,
+U3,HUSB238A-BB001-QN16R PD sink (GPIO/I2C),Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.45x1.45mm,HUSB238A-BB001-QN16R
+U18,PAM8403DR speaker amp L [DONOR speaker spec],Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,PAM8403DR
+U19,PAM8403DR speaker amp R [DONOR speaker spec],Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,PAM8403DR
+SW1,PWR_KEY button input [DONOR mech],,
+U11,Panel logic rail TBD [DONOR],,
+U8,RK3576 SoM 8GB/64-128GB (Seeed lead),,
+J4,SPI programming header/pogo,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,
+D2,Status LED LED_CHG,LED_SMD:LED_0603_1608Metric,
+D1,Status LED LED_PWR,LED_SMD:LED_0603_1608Metric,
+D3,Status LED LED_STAT,LED_SMD:LED_0603_1608Metric,
+J9,Stock antenna ANT0-Top ZXX20B8 [DONOR feed/X/Y] — mechanical only,,
+J10,Stock antenna ANT1-Left ZXX20B8 [DONOR feed/X/Y] — mechanical only,,
+J11,Stock antenna ANT2-Right ZXX20B8 [DONOR feed/X/Y] — mechanical only,,
+SP1,Stock speaker L [DONOR],,
+SP2,Stock speaker R [DONOR],,
+U12,TCA9535PWR 16-bit I2C GPIO expander,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,TCA9535PWR
+U13,"TLA2528IRTER 8-ch 12-bit I2C ADC, 6 used",Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.45x1.45mm,TLA2528IRTER
+TP4,TP GND,,
+TP6,TP I2C_SCL,,
+TP5,TP UART_TX,,
+TP2,TP VBAT,,
+TP3,TP VDD_3V3,,
+TP1,TP VSYS,,
+U15,TPD4E05U06DQAR ESD microSD (x2 for 6 lines),,TPD4E05U06DQAR
+U5,TPS61088RHLR BOOST VSYS->5V ~3A,,TPS61088RHLR
+U7,TPS62826DMQR buck 1.8V 3A,,TPS62826DMQR
+U6,TPS62826DMQR buck 3.3V 3A,,TPS62826DMQR
+J1,USB-C receptacle TYPE-C-31-M-12 (stock position [DONOR]),Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,TYPE-C-31-M-12
+U1,USBLC6-2SC6 ESD USB low-cap,Package_TO_SOT_SMD:SOT-23-6,USBLC6-2SC6
+SW3,VOL_DN button input [DONOR mech],,
+SW2,VOL_UP button input [DONOR mech],,
+U9,W25Q128JVSIQ SPI NOR 16MB bootloader,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,W25Q128JVSIQ
+J3,WP jumper (lock/unlock bootloader),,

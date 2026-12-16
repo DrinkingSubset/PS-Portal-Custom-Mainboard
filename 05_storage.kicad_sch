@@ -1,0 +1,2422 @@
+(kicad_sch
+  (version 20230121)
+  (generator portal_gen)
+  (uuid 7908b8fb-28e3-473a-ac3e-dc726ae2d044)
+  (paper "A3")
+  (title_block
+    (title "05_storage — external microSD")
+    (company "PS Portal Custom Mainboard — Jose Juan Paulino")
+    (comment 1 "Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent.")
+    (comment 2 "All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC.")
+  )
+  (lib_symbols
+    (symbol
+      "Device:C"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.254)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property
+        "Value"
+        "C"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_keywords"
+        "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_description"
+        "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_fp_filters"
+        "C_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol
+        "C_1_1"
+        (pin
+          passive
+          line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name
+            "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name
+            "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "Device:R"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_keywords"
+        "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_description"
+        "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_fp_filters"
+        "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol
+        "R_1_1"
+        (pin
+          passive
+          line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name
+            "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name
+            "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:ESD_SD"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 13.97 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "ESD_SD"
+        (at 0 -13.97 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "ESD_SD_1_1"
+        (rectangle
+          (start -15.24 11.43)
+          (end 15.24 -11.43)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 6.35 0)
+          (length 2.54)
+          (name
+            "SD_CLK"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 3.81 0)
+          (length 2.54)
+          (name
+            "SD_CMD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 1.27 0)
+          (length 2.54)
+          (name
+            "SD_D0"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -1.27 0)
+          (length 2.54)
+          (name
+            "SD_D1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -3.81 0)
+          (length 2.54)
+          (name
+            "SD_D2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -6.35 0)
+          (length 2.54)
+          (name
+            "SD_D3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -8.89 0)
+          (length 2.54)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:microSD_Socket"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 16.51 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "microSD_Socket"
+        (at 0 -16.51 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "microSD_Socket_1_1"
+        (rectangle
+          (start -15.24 13.97)
+          (end 15.24 -13.97)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 8.89 0)
+          (length 2.54)
+          (name
+            "SD_D2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 6.35 0)
+          (length 2.54)
+          (name
+            "SD_D3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 3.81 0)
+          (length 2.54)
+          (name
+            "SD_CMD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 1.27 0)
+          (length 2.54)
+          (name
+            "VDD_3V3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -1.27 0)
+          (length 2.54)
+          (name
+            "SD_CLK"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -3.81 0)
+          (length 2.54)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -6.35 0)
+          (length 2.54)
+          (name
+            "SD_D0"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -8.89 0)
+          (length 2.54)
+          (name
+            "SD_D1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -11.43 0)
+          (length 2.54)
+          (name
+            "SD_CD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L9"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+  )
+  (text
+    "05 STORAGE — externally accessible microSD (push-push, shell cutout, edge [DONOR]).\nInternal storage is eMMC on module. Ribbon daughterboard fallback if edge unreachable."
+    (at 20.00 15.00 0)
+    (effects
+      (font
+        (size 1.78 1.78)
+      )
+      (justify left top)
+    )
+    (uuid 399ae109-1819-45ef-8827-e85007bf9d8e)
+  )
+  (symbol
+    (lib_id "PortalBlocks:microSD_Socket")
+    (at 90.00 90.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 6a930c4d-124c-485a-a243-08c11dae961f)
+    (property
+      "Reference"
+      "J7"
+      (at 92.54 86.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "DM3AT-SF-PEJM5 microSD push-push"
+      (at 92.54 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5"
+      (at 90.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 90.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      "DM3AT-SF-PEJM5"
+      (at 90.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid 2690580e-9305-4a64-a402-c7bff24b50fa)
+    )
+    (pin
+      "L2"
+      (uuid 3a0a1b1c-1536-413d-8984-f8f299f743a2)
+    )
+    (pin
+      "L3"
+      (uuid ca6c0b8d-d021-497d-830c-7ad0083f6311)
+    )
+    (pin
+      "L4"
+      (uuid 82aa51b3-e3d6-4525-b9f1-d39e5836c009)
+    )
+    (pin
+      "L5"
+      (uuid 2835cb17-2f4d-42bf-b7ad-1db6986e7681)
+    )
+    (pin
+      "L6"
+      (uuid 0d6888d1-4625-42e7-86d9-5be8d06eb607)
+    )
+    (pin
+      "L7"
+      (uuid 949a1e8a-7abe-48de-aa7e-d45948c0a592)
+    )
+    (pin
+      "L8"
+      (uuid ace16d01-4554-4ceb-aa9e-4a924b38f4ca)
+    )
+    (pin
+      "L9"
+      (uuid 4248673a-b2f5-43f1-959d-1266d019c9e0)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7908b8fb-28e3-473a-ac3e-dc726ae2d044"
+          (reference "J7")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 72.22 81.11)
+      (xy 68.41 81.11)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ba125f9d-f399-46c0-9823-e42dde239cad)
+  )
+  (global_label
+    "SD_D2"
+    (shape bidirectional)
+    (at 68.41 81.11 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid b02c4ca3-07df-423e-89fb-9701c4cdd7a4)
+  )
+  (wire
+    (pts
+      (xy 72.22 83.65)
+      (xy 68.41 83.65)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2824acc8-0f20-48d1-bf54-660b90e46c0b)
+  )
+  (global_label
+    "SD_D3"
+    (shape bidirectional)
+    (at 68.41 83.65 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 1efb72b5-80bb-4fc0-a809-0d88da395b6d)
+  )
+  (wire
+    (pts
+      (xy 72.22 86.19)
+      (xy 68.41 86.19)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b803165c-f71a-4527-bb96-4c5393032a8e)
+  )
+  (global_label
+    "SD_CMD"
+    (shape bidirectional)
+    (at 68.41 86.19 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 720818a1-0458-4c82-b7fc-de08d82da8e2)
+  )
+  (wire
+    (pts
+      (xy 72.22 88.73)
+      (xy 68.41 88.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 681ce3cd-8190-4e9c-9bcf-8e786054e76b)
+  )
+  (global_label
+    "VDD_3V3"
+    (shape bidirectional)
+    (at 68.41 88.73 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 1c3b63e1-4088-49bf-9ec2-99f590a36921)
+  )
+  (wire
+    (pts
+      (xy 72.22 91.27)
+      (xy 68.41 91.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ecac3290-e0ca-4787-bdf7-8c67d7175fdb)
+  )
+  (global_label
+    "SD_CLK"
+    (shape bidirectional)
+    (at 68.41 91.27 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 4a063327-824d-429e-b0b7-30a7d3af7793)
+  )
+  (wire
+    (pts
+      (xy 72.22 93.81)
+      (xy 68.41 93.81)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ea321054-bdbd-4b35-b500-9d7c0834c1f2)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 68.41 93.81 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid ab2f3995-2063-4492-b9df-4f0241998482)
+  )
+  (wire
+    (pts
+      (xy 72.22 96.35)
+      (xy 68.41 96.35)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 3cf4f058-ec22-437b-8236-b62b8a954746)
+  )
+  (global_label
+    "SD_D0"
+    (shape bidirectional)
+    (at 68.41 96.35 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 8e2689ea-bc8d-44e8-adc1-a50c6b1f6344)
+  )
+  (wire
+    (pts
+      (xy 72.22 98.89)
+      (xy 68.41 98.89)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 185f98cc-897f-4d7a-a3b6-b0c32098996d)
+  )
+  (global_label
+    "SD_D1"
+    (shape bidirectional)
+    (at 68.41 98.89 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid d9f82ab6-7802-4c34-ab0a-72df4e30a235)
+  )
+  (wire
+    (pts
+      (xy 72.22 101.43)
+      (xy 68.41 101.43)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid fba67938-e6b0-40c1-ba96-2fcfb6a4dafc)
+  )
+  (global_label
+    "SD_CD"
+    (shape bidirectional)
+    (at 68.41 101.43 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 2c1b25ad-50f4-472e-9e2b-ee2e24c79758)
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 190.00 45.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 91555e80-4e0e-416d-8aa3-8b4de9c7e748)
+    (property
+      "Reference"
+      "R9"
+      (at 192.54 41.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "22R series (if needed)"
+      (at 192.54 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Resistor_SMD:R_0603_1608Metric"
+      (at 190.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 190.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 190.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid 67c06e66-82ea-4e89-98db-a6c88a6ee3ef)
+    )
+    (pin
+      "2"
+      (uuid ad32207e-0e21-4218-b280-41d33fc7100b)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7908b8fb-28e3-473a-ac3e-dc726ae2d044"
+          (reference "R9")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 190.00 41.19)
+      (xy 190.00 37.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 33dcbf94-abd4-4c17-91c0-eead60209d54)
+  )
+  (global_label
+    "SD_CLK"
+    (shape bidirectional)
+    (at 190.00 37.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 796c54af-94a3-4d91-bd60-7c25013f8d53)
+  )
+  (wire
+    (pts
+      (xy 190.00 48.81)
+      (xy 190.00 52.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a2047095-6a51-43ad-a3ab-85a7dd23ce2f)
+  )
+  (global_label
+    "SD_CLK_SOM"
+    (shape bidirectional)
+    (at 190.00 52.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid a06db53c-a675-4c0a-a9b3-a5049fa8fdf2)
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 190.00 63.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 329a8740-57d3-4c61-b798-738834ca2066)
+    (property
+      "Reference"
+      "R10"
+      (at 192.54 59.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "22R series (if needed)"
+      (at 192.54 63.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Resistor_SMD:R_0603_1608Metric"
+      (at 190.00 63.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 190.00 63.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 190.00 63.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid d2cb47cd-9602-4dff-9d86-838bb61ef721)
+    )
+    (pin
+      "2"
+      (uuid 971c8e08-fae8-4cf5-b54d-71af15dca879)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7908b8fb-28e3-473a-ac3e-dc726ae2d044"
+          (reference "R10")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 190.00 59.19)
+      (xy 190.00 55.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 7cdca6bf-516f-4122-b08f-086b168cc676)
+  )
+  (global_label
+    "SD_CMD"
+    (shape bidirectional)
+    (at 190.00 55.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 2eeeb927-a670-4919-89fc-12f4731eb973)
+  )
+  (wire
+    (pts
+      (xy 190.00 66.81)
+      (xy 190.00 70.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a271464c-c72a-4559-8387-3e9f0ac7f138)
+  )
+  (global_label
+    "SD_CMD_SOM"
+    (shape bidirectional)
+    (at 190.00 70.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 48df0a82-3345-4351-81aa-c959126bdaa2)
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 190.00 81.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 795ec1c8-5f4f-4ce7-b266-78ad09fe3a2d)
+    (property
+      "Reference"
+      "R11"
+      (at 192.54 77.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "22R series (if needed)"
+      (at 192.54 81.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Resistor_SMD:R_0603_1608Metric"
+      (at 190.00 81.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 190.00 81.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 190.00 81.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid e0a964d9-a080-4d50-ba5e-8f4ef6f163ad)
+    )
+    (pin
+      "2"
+      (uuid dbd902a3-b874-412d-aed6-b332b11ddcb2)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7908b8fb-28e3-473a-ac3e-dc726ae2d044"
+          (reference "R11")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 190.00 77.19)
+      (xy 190.00 73.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 76be2ed4-d796-4460-b05f-d9121631df58)
+  )
+  (global_label
+    "SD_D0"
+    (shape bidirectional)
+    (at 190.00 73.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid f2da6de2-77c4-48b1-8e8e-ec654acd859a)
+  )
+  (wire
+    (pts
+      (xy 190.00 84.81)
+      (xy 190.00 88.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 7df0b83e-b408-480e-8a3d-9e5f798f4a7c)
+  )
+  (global_label
+    "SD_D0_SOM"
+    (shape bidirectional)
+    (at 190.00 88.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid d94e126f-1b46-4f59-b3a8-789ca3f42ee3)
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 190.00 99.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 2d9cda6a-ceb0-4306-986b-398853df1646)
+    (property
+      "Reference"
+      "R12"
+      (at 192.54 95.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "22R series (if needed)"
+      (at 192.54 99.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Resistor_SMD:R_0603_1608Metric"
+      (at 190.00 99.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 190.00 99.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 190.00 99.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid 0cf6b28b-006f-44b8-a5c6-845f613950ad)
+    )
+    (pin
+      "2"
+      (uuid 15ed9484-c38b-4c5e-ad0e-77ee97f70c09)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7908b8fb-28e3-473a-ac3e-dc726ae2d044"
+          (reference "R12")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 190.00 95.19)
+      (xy 190.00 91.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b4f1bcf2-30ef-4edd-b5d5-cb119d379133)
+  )
+  (global_label
+    "SD_D1"
+    (shape bidirectional)
+    (at 190.00 91.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid c0a81658-ead0-4b3c-94a7-6cdd3ffd3520)
+  )
+  (wire
+    (pts
+      (xy 190.00 102.81)
+      (xy 190.00 106.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 9cd3e484-ca6d-4c2d-8552-b4d7168f927c)
+  )
+  (global_label
+    "SD_D1_SOM"
+    (shape bidirectional)
+    (at 190.00 106.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid b0ae8faf-c109-4c83-9251-3c8442af857e)
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 190.00 117.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 1699d4d5-cbc8-452c-9f48-294777782a1c)
+    (property
+      "Reference"
+      "R13"
+      (at 192.54 113.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "22R series (if needed)"
+      (at 192.54 117.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Resistor_SMD:R_0603_1608Metric"
+      (at 190.00 117.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 190.00 117.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 190.00 117.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid 4826e7f0-78b7-4208-85ec-aa0e22658f22)
+    )
+    (pin
+      "2"
+      (uuid f8ed1974-261b-4646-9900-708b48cf8b1f)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7908b8fb-28e3-473a-ac3e-dc726ae2d044"
+          (reference "R13")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 190.00 113.19)
+      (xy 190.00 109.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2a8845ad-5a3a-4378-a7ec-1e605090b765)
+  )
+  (global_label
+    "SD_D2"
+    (shape bidirectional)
+    (at 190.00 109.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 52819812-0889-4c94-b599-e0d54a82330e)
+  )
+  (wire
+    (pts
+      (xy 190.00 120.81)
+      (xy 190.00 124.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c4bdb2ff-0e88-4116-8b5c-b9208b0cf45b)
+  )
+  (global_label
+    "SD_D2_SOM"
+    (shape bidirectional)
+    (at 190.00 124.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid fde769d2-d115-4341-9017-52079e9aceb7)
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 190.00 135.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid b75dcc04-6eeb-4a67-b770-000daae4a628)
+    (property
+      "Reference"
+      "R14"
+      (at 192.54 131.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "22R series (if needed)"
+      (at 192.54 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Resistor_SMD:R_0603_1608Metric"
+      (at 190.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 190.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 190.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid f949a89c-441c-433a-b939-4cea159ef56e)
+    )
+    (pin
+      "2"
+      (uuid 76f3860f-9398-4782-8b46-9e335e18159f)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7908b8fb-28e3-473a-ac3e-dc726ae2d044"
+          (reference "R14")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 190.00 131.19)
+      (xy 190.00 127.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 7e170525-7514-4129-a283-d3b245c10c9b)
+  )
+  (global_label
+    "SD_D3"
+    (shape bidirectional)
+    (at 190.00 127.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid df474be3-e070-44bc-8645-1cebccde2450)
+  )
+  (wire
+    (pts
+      (xy 190.00 138.81)
+      (xy 190.00 142.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 87bfa034-6df1-4feb-86b2-c43262d17816)
+  )
+  (global_label
+    "SD_D3_SOM"
+    (shape bidirectional)
+    (at 190.00 142.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 311d6eae-0d58-4357-aada-467b1d9f764a)
+  )
+  (symbol
+    (lib_id "PortalBlocks:ESD_SD")
+    (at 300.00 90.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 4e894e55-3066-4c5d-8e35-78ff8af449d9)
+    (property
+      "Reference"
+      "U15"
+      (at 302.54 86.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "TPD4E05U06DQAR ESD microSD (x2 for 6 lines)"
+      (at 302.54 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 300.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 300.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      "TPD4E05U06DQAR"
+      (at 300.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid d50e5c9d-86ba-4df9-81db-ae70f10b77c2)
+    )
+    (pin
+      "L2"
+      (uuid 47be2569-5ce3-4b00-9d85-ed0a4cf49d84)
+    )
+    (pin
+      "L3"
+      (uuid ef6c4d6b-ba80-4798-8396-01084bd52edb)
+    )
+    (pin
+      "L4"
+      (uuid 563f7bda-cd6a-4f53-90f5-99ecdb9b0e11)
+    )
+    (pin
+      "L5"
+      (uuid 27e531c9-2b13-45e4-92c3-5c96133e2b49)
+    )
+    (pin
+      "L6"
+      (uuid a8e68193-5909-4d01-8df6-c1ee542e5ea6)
+    )
+    (pin
+      "L7"
+      (uuid 67479efc-35bc-4cff-97b7-b824e9406743)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7908b8fb-28e3-473a-ac3e-dc726ae2d044"
+          (reference "U15")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 282.22 83.65)
+      (xy 278.41 83.65)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid dc3b927a-3602-43a2-a3d3-9efb20f87a67)
+  )
+  (global_label
+    "SD_CLK"
+    (shape bidirectional)
+    (at 278.41 83.65 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid c1dc3b9e-bb77-4441-89ec-66bdc07bed37)
+  )
+  (wire
+    (pts
+      (xy 282.22 86.19)
+      (xy 278.41 86.19)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b722909c-be12-4646-993c-b1bf8ddadc74)
+  )
+  (global_label
+    "SD_CMD"
+    (shape bidirectional)
+    (at 278.41 86.19 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 2b61be40-5dc8-4579-b5d2-c89b4d2d12eb)
+  )
+  (wire
+    (pts
+      (xy 282.22 88.73)
+      (xy 278.41 88.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2cb18a40-cd7c-4aab-8e1b-cfc0f258c6bb)
+  )
+  (global_label
+    "SD_D0"
+    (shape bidirectional)
+    (at 278.41 88.73 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 0e0e1273-6a31-4d3e-afba-ea98a89a4d9b)
+  )
+  (wire
+    (pts
+      (xy 282.22 91.27)
+      (xy 278.41 91.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d86eeb9d-a3bd-4420-ada1-e3be7681ef94)
+  )
+  (global_label
+    "SD_D1"
+    (shape bidirectional)
+    (at 278.41 91.27 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 67b534a7-2c11-4946-860b-7590e2cc6d1e)
+  )
+  (wire
+    (pts
+      (xy 282.22 93.81)
+      (xy 278.41 93.81)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 0c1472d6-7d46-4bc9-80d4-49e3c2d36ed6)
+  )
+  (global_label
+    "SD_D2"
+    (shape bidirectional)
+    (at 278.41 93.81 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 073e513e-cfa3-44f5-a342-f453ad7f0f8f)
+  )
+  (wire
+    (pts
+      (xy 282.22 96.35)
+      (xy 278.41 96.35)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b27f00b8-26e3-42f9-8579-c9b5a09e8c28)
+  )
+  (global_label
+    "SD_D3"
+    (shape bidirectional)
+    (at 278.41 96.35 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid ff240324-7001-4a82-85d9-6ce0baea0f50)
+  )
+  (wire
+    (pts
+      (xy 282.22 98.89)
+      (xy 278.41 98.89)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c290768a-bbe9-4694-aff8-e439a78bebe9)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 278.41 98.89 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 1169a257-ff7e-40d4-8a63-4448ce391840)
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 190.00 165.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid b35a62b4-50cd-4590-911b-5b99502bb728)
+    (property
+      "Reference"
+      "R15"
+      (at 192.54 161.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "10k card-detect pull-up"
+      (at 192.54 165.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Resistor_SMD:R_0603_1608Metric"
+      (at 190.00 165.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 190.00 165.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 190.00 165.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid 9ff6a4a8-4447-4428-ac0f-aa4849d44042)
+    )
+    (pin
+      "2"
+      (uuid 3924a41c-0f76-4505-8944-52fb8621593f)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7908b8fb-28e3-473a-ac3e-dc726ae2d044"
+          (reference "R15")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 190.00 161.19)
+      (xy 190.00 157.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 89848f30-842e-468b-ad6f-7276d6780627)
+  )
+  (global_label
+    "VDD_3V3"
+    (shape bidirectional)
+    (at 190.00 157.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 7d1292a2-7d04-4c7c-9ac4-955550231beb)
+  )
+  (wire
+    (pts
+      (xy 190.00 168.81)
+      (xy 190.00 172.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 5853ee3f-4ca2-475a-a59d-ea588d69a478)
+  )
+  (global_label
+    "SD_CD"
+    (shape bidirectional)
+    (at 190.00 172.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 20db6a28-6a00-4e53-84ef-0e439b6b50e9)
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 240.00 165.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 9199e990-3d9b-4223-bc24-59b398858b4c)
+    (property
+      "Reference"
+      "C14"
+      (at 242.54 161.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "100nF"
+      (at 242.54 165.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Capacitor_SMD:C_0603_1608Metric"
+      (at 240.00 165.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 240.00 165.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 240.00 165.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid 21c8f35c-faec-457e-b687-afdcdf9d7c37)
+    )
+    (pin
+      "2"
+      (uuid f2d342da-bec1-4ae5-af6b-83e4ae328691)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7908b8fb-28e3-473a-ac3e-dc726ae2d044"
+          (reference "C14")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 240.00 161.19)
+      (xy 240.00 157.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a6ffbd67-af04-4ab1-b3e6-b112c6e984ec)
+  )
+  (global_label
+    "VDD_3V3"
+    (shape bidirectional)
+    (at 240.00 157.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 1e8de8a6-4f7e-41e0-9016-8d3a7c456958)
+  )
+  (wire
+    (pts
+      (xy 240.00 168.81)
+      (xy 240.00 172.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 62373b1e-e483-4eec-bce0-0b9a07e93d35)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 240.00 172.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 8ad7b66f-51c7-4cc9-a8a0-dfcd746022a3)
+  )
+  (sheet_instances
+    (path
+      "/"
+      (page "1")
+    )
+  )
+)

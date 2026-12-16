@@ -1,0 +1,5732 @@
+(kicad_sch
+  (version 20230121)
+  (generator portal_gen)
+  (uuid c4f33771-5d3d-4b5b-96e8-995ff6b82c45)
+  (paper "A3")
+  (title_block
+    (title "01_power — USB-C PD, charger, fuel gauge, rails")
+    (company "PS Portal Custom Mainboard — Jose Juan Paulino")
+    (comment 1 "Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent.")
+    (comment 2 "All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC.")
+  )
+  (lib_symbols
+    (symbol
+      "Connector:USB_C_Receptacle_USB2.0_16P"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "J"
+        (at 0 22.225 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "USB_C_Receptacle_USB2.0_16P"
+        (at 0 19.685 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 3.81 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+        (at 3.81 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_keywords"
+        "usb universal serial bus type-C USB2.0"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_description"
+        "USB 2.0-only 16P Type-C Receptacle connector"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_fp_filters"
+        "USB*C*Receptacle*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "USB_C_Receptacle_USB2.0_16P_0_0"
+        (rectangle
+          (start -0.254 -17.78)
+          (end 0.254 -16.764)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 -14.986)
+          (end 9.144 -15.494)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 -12.446)
+          (end 9.144 -12.954)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 -4.826)
+          (end 9.144 -5.334)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 -2.286)
+          (end 9.144 -2.794)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 0.254)
+          (end 9.144 -0.254)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 2.794)
+          (end 9.144 2.286)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 7.874)
+          (end 9.144 7.366)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 10.414)
+          (end 9.144 9.906)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 15.494)
+          (end 9.144 14.986)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol
+        "USB_C_Receptacle_USB2.0_16P_0_1"
+        (rectangle
+          (start -10.16 17.78)
+          (end 10.16 -17.78)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (arc
+          (start -8.89 -3.81)
+          (mid -6.985 -5.7067)
+          (end -5.08 -3.81)
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (arc
+          (start -7.62 -3.81)
+          (mid -6.985 -4.4423)
+          (end -6.35 -3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (arc
+          (start -7.62 -3.81)
+          (mid -6.985 -4.4423)
+          (end -6.35 -3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (rectangle
+          (start -7.62 -3.81)
+          (end -6.35 3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (arc
+          (start -6.35 3.81)
+          (mid -6.985 4.4423)
+          (end -7.62 3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (arc
+          (start -6.35 3.81)
+          (mid -6.985 4.4423)
+          (end -7.62 3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (arc
+          (start -5.08 3.81)
+          (mid -6.985 5.7067)
+          (end -8.89 3.81)
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center -2.54 1.143)
+          (radius 0.635)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (circle
+          (center 0 -5.842)
+          (radius 1.27)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy -8.89 -3.81)
+            (xy -8.89 3.81)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -5.08 3.81)
+            (xy -5.08 -3.81)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 -5.842)
+            (xy 0 4.318)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 -3.302)
+            (xy -2.54 -0.762)
+            (xy -2.54 0.508)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 -2.032)
+            (xy 2.54 0.508)
+            (xy 2.54 1.778)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.27 4.318)
+            (xy 0 6.858)
+            (xy 1.27 4.318)
+            (xy -1.27 4.318)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (rectangle
+          (start 1.905 1.778)
+          (end 3.175 3.048)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+      )
+      (symbol
+        "USB_C_Receptacle_USB2.0_16P_1_1"
+        (pin
+          passive
+          line
+          (at 0 -22.86 90)
+          (length 5.08)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "A1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 0 -22.86 90)
+          (length 5.08)
+          hide
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "A12"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 15.24 15.24 180)
+          (length 5.08)
+          (name
+            "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "A4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 15.24 10.16 180)
+          (length 5.08)
+          (name
+            "CC1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "A5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 15.24 -2.54 180)
+          (length 5.08)
+          (name
+            "D+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "A6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 15.24 2.54 180)
+          (length 5.08)
+          (name
+            "D-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "A7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 15.24 -12.7 180)
+          (length 5.08)
+          (name
+            "SBU1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "A8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 15.24 15.24 180)
+          (length 5.08)
+          hide
+          (name
+            "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "A9"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 0 -22.86 90)
+          (length 5.08)
+          hide
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "B1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 0 -22.86 90)
+          (length 5.08)
+          hide
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "B12"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 15.24 15.24 180)
+          (length 5.08)
+          hide
+          (name
+            "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "B4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 15.24 7.62 180)
+          (length 5.08)
+          (name
+            "CC2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "B5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 15.24 -5.08 180)
+          (length 5.08)
+          (name
+            "D+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "B6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name
+            "D-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "B7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 15.24 -15.24 180)
+          (length 5.08)
+          (name
+            "SBU2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "B8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 15.24 15.24 180)
+          (length 5.08)
+          hide
+          (name
+            "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "B9"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -7.62 -22.86 90)
+          (length 5.08)
+          (name
+            "SHIELD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "S1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "Device:C"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.254)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property
+        "Value"
+        "C"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_keywords"
+        "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_description"
+        "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_fp_filters"
+        "C_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol
+        "C_1_1"
+        (pin
+          passive
+          line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name
+            "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name
+            "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "Device:R"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_keywords"
+        "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_description"
+        "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "ki_fp_filters"
+        "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol
+        "R_1_1"
+        (pin
+          passive
+          line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name
+            "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name
+            "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:BatteryConn_DONOR"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "BatteryConn_DONOR"
+        (at 0 -10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "BatteryConn_DONOR_1_1"
+        (rectangle
+          (start -15.24 7.62)
+          (end 15.24 -7.62)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 2.54 0)
+          (length 2.54)
+          (name
+            "VBAT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 0.00 0)
+          (length 2.54)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -2.54 0)
+          (length 2.54)
+          (name
+            "BAT_NTC"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -5.08 0)
+          (length 2.54)
+          (name
+            "BAT_ID"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:Boost_5V"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 8.89 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "Boost_5V"
+        (at 0 -8.89 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "Boost_5V_1_1"
+        (rectangle
+          (start -15.24 6.35)
+          (end 15.24 -6.35)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 1.27 0)
+          (length 2.54)
+          (name
+            "VSYS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -1.27 0)
+          (length 2.54)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -3.81 0)
+          (length 2.54)
+          (name
+            "EN"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 17.78 1.27 180)
+          (length 2.54)
+          (name
+            "VDD_5V"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "R1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:Buck_VDD_1V8"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 8.89 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "Buck_VDD_1V8"
+        (at 0 -8.89 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "Buck_VDD_1V8_1_1"
+        (rectangle
+          (start -15.24 6.35)
+          (end 15.24 -6.35)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 1.27 0)
+          (length 2.54)
+          (name
+            "VSYS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -1.27 0)
+          (length 2.54)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -3.81 0)
+          (length 2.54)
+          (name
+            "EN"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 17.78 1.27 180)
+          (length 2.54)
+          (name
+            "VDD_1V8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "R1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:Buck_VDD_3V3"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 8.89 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "Buck_VDD_3V3"
+        (at 0 -8.89 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "Buck_VDD_3V3_1_1"
+        (rectangle
+          (start -15.24 6.35)
+          (end 15.24 -6.35)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 1.27 0)
+          (length 2.54)
+          (name
+            "VSYS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -1.27 0)
+          (length 2.54)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -3.81 0)
+          (length 2.54)
+          (name
+            "EN"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 17.78 1.27 180)
+          (length 2.54)
+          (name
+            "VDD_3V3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "R1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:Charger_BQ25"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "Charger_BQ25"
+        (at 0 -11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "Charger_BQ25_1_1"
+        (rectangle
+          (start -15.24 8.89)
+          (end 15.24 -8.89)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 3.81 0)
+          (length 2.54)
+          (name
+            "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 1.27 0)
+          (length 2.54)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -1.27 0)
+          (length 2.54)
+          (name
+            "I2C_SCL"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -3.81 0)
+          (length 2.54)
+          (name
+            "I2C_SDA"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -6.35 0)
+          (length 2.54)
+          (name
+            "CHG_STAT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 17.78 3.81 180)
+          (length 2.54)
+          (name
+            "VSYS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "R1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 17.78 1.27 180)
+          (length 2.54)
+          (name
+            "VBAT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "R2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 17.78 -1.27 180)
+          (length 2.54)
+          (name
+            "SYS_OK"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "R3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:ESD_USB"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "ESD_USB"
+        (at 0 -10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "ESD_USB_1_1"
+        (rectangle
+          (start -15.24 7.62)
+          (end 15.24 -7.62)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 2.54 0)
+          (length 2.54)
+          (name
+            "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 0.00 0)
+          (length 2.54)
+          (name
+            "USB_DP"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -2.54 0)
+          (length 2.54)
+          (name
+            "USB_DM"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -5.08 0)
+          (length 2.54)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 17.78 2.54 180)
+          (length 2.54)
+          (name
+            "VBUS_P"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "R1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 17.78 0.00 180)
+          (length 2.54)
+          (name
+            "USB_DP_P"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "R2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 17.78 -2.54 180)
+          (length 2.54)
+          (name
+            "USB_DM_P"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "R3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:FuelGauge_BQ27"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "FuelGauge_BQ27"
+        (at 0 -11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "FuelGauge_BQ27_1_1"
+        (rectangle
+          (start -15.24 8.89)
+          (end 15.24 -8.89)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 3.81 0)
+          (length 2.54)
+          (name
+            "VBAT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 1.27 0)
+          (length 2.54)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -1.27 0)
+          (length 2.54)
+          (name
+            "I2C_SCL"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -3.81 0)
+          (length 2.54)
+          (name
+            "I2C_SDA"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -6.35 0)
+          (length 2.54)
+          (name
+            "NTC"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 17.78 3.81 180)
+          (length 2.54)
+          (name
+            "FG_ALERT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "R1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:PD_Sink_Ctrl"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "PD_Sink_Ctrl"
+        (at 0 -10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "PD_Sink_Ctrl_1_1"
+        (rectangle
+          (start -15.24 7.62)
+          (end 15.24 -7.62)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 2.54 0)
+          (length 2.54)
+          (name
+            "CC1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 0.00 0)
+          (length 2.54)
+          (name
+            "CC2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -2.54 0)
+          (length 2.54)
+          (name
+            "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 -5.08 0)
+          (length 2.54)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 17.78 2.54 180)
+          (length 2.54)
+          (name
+            "PD_STAT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "R1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+  )
+  (text
+    "01 POWER — USB-C + PD sink controller -> BQ25-class charger/power-path -> VSYS (1S HV cell, nominal 3.87V, charge cutoff 4.45V — photo-confirmed 2026-12-16); BQ27-class fuel gauge at battery.\nVDD_5V is a BOOST from VSYS (review fix #1). Run-while-charging required. Charger MPN MUST support programmable 4.45V charge (not fixed 4.2V); fuel-gauge profile for HV cell; all VSYS loads tolerate up to 4.45V. MPNs proposed 2026-12-16 (see README MPN table). Battery connector [DONOR pinout]."
+    (at 20.00 15.00 0)
+    (effects
+      (font
+        (size 1.78 1.78)
+      )
+      (justify left top)
+    )
+    (uuid eebdfa95-d9d9-493a-90f2-94163c99f0a3)
+  )
+  (symbol
+    (lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+    (at 60.00 60.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid ae173f3d-079e-4eee-9534-766bd8a3594e)
+    (property
+      "Reference"
+      "J1"
+      (at 62.54 56.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "USB-C receptacle TYPE-C-31-M-12 (stock position [DONOR])"
+      (at 62.54 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+      (at 60.00 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 60.00 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      "TYPE-C-31-M-12"
+      (at 60.00 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "A1"
+      (uuid 3046f575-ce67-43b1-9753-314dce6f6ff0)
+    )
+    (pin
+      "A12"
+      (uuid f8b75f98-577b-4321-ab0d-8862066c1d0c)
+    )
+    (pin
+      "A4"
+      (uuid 9abd84db-e5aa-4f27-835d-b1ab977e65a6)
+    )
+    (pin
+      "A5"
+      (uuid eb48dbc3-e466-456c-b36d-5a7938679c61)
+    )
+    (pin
+      "A6"
+      (uuid cd1f9e7d-8ac8-4fce-b6e1-363f9f94d0e5)
+    )
+    (pin
+      "A7"
+      (uuid 0dbf6cce-6cfb-49c0-8aa1-7fd0bde032d6)
+    )
+    (pin
+      "A8"
+      (uuid 6999e1dd-7e44-45c0-9475-1bd805085ca3)
+    )
+    (pin
+      "A9"
+      (uuid 2391bfc8-6eae-4466-ba42-05724cda06ff)
+    )
+    (pin
+      "B1"
+      (uuid aac273c7-fec5-4bba-9e54-f1c5c469f160)
+    )
+    (pin
+      "B12"
+      (uuid 2b658abc-5e75-45cb-951d-4064583ad087)
+    )
+    (pin
+      "B4"
+      (uuid 86578984-f164-494e-aad8-ac190b0fc454)
+    )
+    (pin
+      "B5"
+      (uuid 59e75bfc-6bd7-4ba0-9cf4-d90d848b8d54)
+    )
+    (pin
+      "B6"
+      (uuid 6bc2bd85-8269-4862-a4e1-817cb0d7f199)
+    )
+    (pin
+      "B7"
+      (uuid d9fd2566-8d14-4518-b879-5c2824603532)
+    )
+    (pin
+      "B8"
+      (uuid ed1c88b8-5224-4211-a0d2-f5f465017adc)
+    )
+    (pin
+      "B9"
+      (uuid ab341c61-8b77-4085-a3fa-63276a57e814)
+    )
+    (pin
+      "S1"
+      (uuid c9d2ef8b-5d69-46ba-a516-ba29d03610d2)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "J1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 75.24 44.76)
+      (xy 79.05 44.76)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 39cec9a9-add9-4eb3-ad3b-b0399dfa2318)
+  )
+  (global_label
+    "VBUS"
+    (shape bidirectional)
+    (at 79.05 44.76 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 947792f7-262f-42f0-a9de-a2b898de2590)
+  )
+  (wire
+    (pts
+      (xy 60.00 82.86)
+      (xy 60.00 86.67)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid bc44229f-5211-4ae2-98be-02266063157a)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 60.00 86.67 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 4eb68362-8d13-4e85-bf28-b06fc886fe71)
+  )
+  (wire
+    (pts
+      (xy 75.24 49.84)
+      (xy 79.05 49.84)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 16294517-947c-4b5d-a353-5bf2e55c8b2d)
+  )
+  (global_label
+    "CC1"
+    (shape bidirectional)
+    (at 79.05 49.84 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 397245a4-fc04-4adc-b65f-ae67a480ac63)
+  )
+  (wire
+    (pts
+      (xy 75.24 52.38)
+      (xy 79.05 52.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 3d942de2-b8ea-4e0c-894e-7c79da650050)
+  )
+  (global_label
+    "CC2"
+    (shape bidirectional)
+    (at 79.05 52.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 3bd577e4-4de2-4026-b4c8-393adb3feb11)
+  )
+  (wire
+    (pts
+      (xy 75.24 62.54)
+      (xy 79.05 62.54)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 66cc81e4-74f1-4d82-848b-730792cef188)
+  )
+  (global_label
+    "USB_DP"
+    (shape bidirectional)
+    (at 79.05 62.54 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 43335ca2-0c2f-488b-9e7e-773d1b950065)
+  )
+  (wire
+    (pts
+      (xy 75.24 57.46)
+      (xy 79.05 57.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 95a63d91-5ddd-40cd-84e3-df9c86d27663)
+  )
+  (global_label
+    "USB_DM"
+    (shape bidirectional)
+    (at 79.05 57.46 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 583da708-158e-4cbe-bc35-e4b9bee060ec)
+  )
+  (wire
+    (pts
+      (xy 75.24 72.70)
+      (xy 79.05 72.70)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 7a60db88-0537-430c-a6d2-e05db0842c66)
+  )
+  (global_label
+    "USB_SBU1"
+    (shape bidirectional)
+    (at 79.05 72.70 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 33a4b577-0cf8-4587-9bcf-ef1d17001df9)
+  )
+  (wire
+    (pts
+      (xy 75.24 75.24)
+      (xy 79.05 75.24)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 7b1dcdad-b5c9-48e5-af40-a40199b2b06d)
+  )
+  (global_label
+    "USB_SBU2"
+    (shape bidirectional)
+    (at 79.05 75.24 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid e669e385-5299-4fc1-8048-b42a32fdfa7a)
+  )
+  (wire
+    (pts
+      (xy 75.24 65.08)
+      (xy 79.05 65.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 28839fe0-e125-465c-94e7-245d6442b9b6)
+  )
+  (global_label
+    "USB_DP"
+    (shape bidirectional)
+    (at 79.05 65.08 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 85c71afe-92be-406a-8ece-a4cbf7797b08)
+  )
+  (wire
+    (pts
+      (xy 75.24 60.00)
+      (xy 79.05 60.00)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d4c3016d-9f26-4af1-a041-d486f07a30e9)
+  )
+  (global_label
+    "USB_DM"
+    (shape bidirectional)
+    (at 79.05 60.00 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 772c9753-911a-4395-a049-5728c9dfbfe4)
+  )
+  (wire
+    (pts
+      (xy 52.38 82.86)
+      (xy 52.38 86.67)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid fb0fbf01-d8a3-4787-9f23-b96b01e628c8)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 52.38 86.67 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 2271e850-7a44-460e-a209-b41e6f545476)
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 110.00 45.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 2011503b-2584-4b9f-93d6-1ff8508152af)
+    (property
+      "Reference"
+      "R1"
+      (at 112.54 41.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "5.1k Rd (sink)"
+      (at 112.54 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Resistor_SMD:R_0603_1608Metric"
+      (at 110.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 110.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 110.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid 6b30ab15-ab25-42ae-beb7-4f06295b6ca7)
+    )
+    (pin
+      "2"
+      (uuid 0fdd8bb2-a304-4062-9b77-a07b362a2262)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "R1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 110.00 41.19)
+      (xy 110.00 37.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid fb51d27e-a98e-46ca-859c-3cfef2819658)
+  )
+  (global_label
+    "CC1"
+    (shape bidirectional)
+    (at 110.00 37.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 3ddc8cfe-81ce-4026-863d-b0dfca31d742)
+  )
+  (wire
+    (pts
+      (xy 110.00 48.81)
+      (xy 110.00 52.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 917c9f21-8881-466b-9bf7-606e0463ac5c)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 110.00 52.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 4ed1ba5a-748f-4e09-9a21-3bcff8025d8f)
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 110.00 65.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid d065ab83-8d85-41bc-b995-f4472303f661)
+    (property
+      "Reference"
+      "R2"
+      (at 112.54 61.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "5.1k Rd (sink)"
+      (at 112.54 65.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Resistor_SMD:R_0603_1608Metric"
+      (at 110.00 65.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 110.00 65.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 110.00 65.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid cb63b1f8-8b57-4ef0-820a-dd62423a5ca4)
+    )
+    (pin
+      "2"
+      (uuid 9df7a1fb-c186-4129-a25e-03be79006885)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "R2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 110.00 61.19)
+      (xy 110.00 57.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 8289b3bd-7c4e-4610-8414-ce237c2f3a09)
+  )
+  (global_label
+    "CC2"
+    (shape bidirectional)
+    (at 110.00 57.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid cedfc49e-259a-4b49-aef7-b6d5dbc13ac4)
+  )
+  (wire
+    (pts
+      (xy 110.00 68.81)
+      (xy 110.00 72.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid f5f92673-c9b8-4b93-b768-d19e395d3fa7)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 110.00 72.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 07b3b4df-e886-4911-9692-99f924984398)
+  )
+  (symbol
+    (lib_id "PortalBlocks:ESD_USB")
+    (at 150.00 60.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 57177ca1-12f3-4db1-9489-b2fef38872ee)
+    (property
+      "Reference"
+      "U1"
+      (at 152.54 56.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "USBLC6-2SC6 ESD USB low-cap"
+      (at 152.54 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Package_TO_SOT_SMD:SOT-23-6"
+      (at 150.00 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 150.00 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      "USBLC6-2SC6"
+      (at 150.00 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid a4a8e6f3-d8da-4705-952a-50b1046e1d52)
+    )
+    (pin
+      "L2"
+      (uuid ee1eb7eb-38c2-42d3-ba9c-7a1a62662757)
+    )
+    (pin
+      "L3"
+      (uuid 0278d1f9-b416-466a-b8e5-121725bbd852)
+    )
+    (pin
+      "L4"
+      (uuid 22a72801-683e-4340-9998-7c26876851e1)
+    )
+    (pin
+      "R1"
+      (uuid f47d7784-62c2-46fa-b0c4-e58f6e3697e8)
+    )
+    (pin
+      "R2"
+      (uuid 40310b39-7e0b-4f53-a64c-a76c6ba28599)
+    )
+    (pin
+      "R3"
+      (uuid 2afeca12-445d-4cc5-82e5-393c6738e1e5)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "U1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 132.22 57.46)
+      (xy 128.41 57.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 5256df9b-f973-4676-8ee5-2bb75e75d0e3)
+  )
+  (global_label
+    "VBUS"
+    (shape bidirectional)
+    (at 128.41 57.46 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 8e98e119-8abe-4daa-aeff-c5a352966b26)
+  )
+  (wire
+    (pts
+      (xy 132.22 60.00)
+      (xy 128.41 60.00)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c127aeb1-a4b3-431a-80e4-77d212ddbbd3)
+  )
+  (global_label
+    "USB_DP"
+    (shape bidirectional)
+    (at 128.41 60.00 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 6d4990a2-f53f-42ac-a71d-36edb5535a1c)
+  )
+  (wire
+    (pts
+      (xy 132.22 62.54)
+      (xy 128.41 62.54)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b5a26ac1-c8fa-41c5-8a4a-7e54fe318c07)
+  )
+  (global_label
+    "USB_DM"
+    (shape bidirectional)
+    (at 128.41 62.54 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid a5e8626f-7015-4899-b409-ebe8f97cabbd)
+  )
+  (wire
+    (pts
+      (xy 132.22 65.08)
+      (xy 128.41 65.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 71a1b77c-8177-43ff-9822-45e690562f3c)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 128.41 65.08 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 210c1520-f8ff-4b0e-8fad-0d609c187032)
+  )
+  (wire
+    (pts
+      (xy 167.78 57.46)
+      (xy 171.59 57.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 916f296b-f8b0-4dc1-a903-d1f595f586dc)
+  )
+  (global_label
+    "VBUS"
+    (shape bidirectional)
+    (at 171.59 57.46 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 7f72314e-4a0f-43ed-8277-345952305f9f)
+  )
+  (wire
+    (pts
+      (xy 167.78 60.00)
+      (xy 171.59 60.00)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 33cbe168-7133-4c5c-89fe-1b93093c20d3)
+  )
+  (global_label
+    "USB_DP_SOM"
+    (shape bidirectional)
+    (at 171.59 60.00 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid c29412e0-ab99-4e64-bc0f-32d662c55b8e)
+  )
+  (wire
+    (pts
+      (xy 167.78 62.54)
+      (xy 171.59 62.54)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid fb7398e4-91ae-4ce7-acb5-f4ca6d180ffd)
+  )
+  (global_label
+    "USB_DM_SOM"
+    (shape bidirectional)
+    (at 171.59 62.54 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 9af9095a-e889-477d-8a66-0a7f85877bd9)
+  )
+  (symbol
+    (lib_id "PortalBlocks:Charger_BQ25")
+    (at 210.00 60.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 361db0aa-5f50-46a2-925d-f6befde3f530)
+    (property
+      "Reference"
+      "U2"
+      (at 212.54 56.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "BQ25895RTWR charger/power-path, VREG prog to 4.45V"
+      (at 212.54 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
+      (at 210.00 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 210.00 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      "BQ25895RTWR"
+      (at 210.00 60.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid 6c63a08f-826a-4ba6-a128-cdbb9967b3f6)
+    )
+    (pin
+      "L2"
+      (uuid fb40c664-9c50-4845-90d8-9dadf1fd956c)
+    )
+    (pin
+      "L3"
+      (uuid 128751f9-fa58-42b5-a481-6251a6d7adff)
+    )
+    (pin
+      "L4"
+      (uuid 6cfbf2de-b63b-46a9-a65b-84e8d660aa8a)
+    )
+    (pin
+      "L5"
+      (uuid 7b95668d-c791-4c6b-864a-20142c7df206)
+    )
+    (pin
+      "R1"
+      (uuid e0cbc671-cb17-4cfa-a574-53cbb999080f)
+    )
+    (pin
+      "R2"
+      (uuid f57b48c0-5aca-4fcc-8328-7aec1c084b15)
+    )
+    (pin
+      "R3"
+      (uuid c4085a2a-20da-4988-b474-43dd2726b267)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "U2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 192.22 56.19)
+      (xy 188.41 56.19)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid bf2d64d8-560b-4c49-bde6-f19c4a0d8c2c)
+  )
+  (global_label
+    "VBUS"
+    (shape bidirectional)
+    (at 188.41 56.19 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 2a93e794-943c-427b-bad2-ae6c08a7f0ba)
+  )
+  (wire
+    (pts
+      (xy 192.22 58.73)
+      (xy 188.41 58.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c81d0538-b7ce-4e08-9d22-199021eb7a86)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 188.41 58.73 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 948ade51-be7e-45cf-977a-45dcc1d6c343)
+  )
+  (wire
+    (pts
+      (xy 192.22 61.27)
+      (xy 188.41 61.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b8ce8a3c-ab2b-4346-9b1a-546fbff866da)
+  )
+  (global_label
+    "I2C_SCL"
+    (shape bidirectional)
+    (at 188.41 61.27 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 5d1c0a04-8abc-4e21-9da8-3daea0d4e394)
+  )
+  (wire
+    (pts
+      (xy 192.22 63.81)
+      (xy 188.41 63.81)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 5c2c3cb7-4f64-4b37-8f5e-392b2cb00ad8)
+  )
+  (global_label
+    "I2C_SDA"
+    (shape bidirectional)
+    (at 188.41 63.81 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 60ae5d4e-ec7a-4be4-b3ea-2336181e1de0)
+  )
+  (wire
+    (pts
+      (xy 192.22 66.35)
+      (xy 188.41 66.35)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d28d789a-f3d5-4ad7-9a0a-d61cda69de60)
+  )
+  (global_label
+    "CHG_STAT"
+    (shape bidirectional)
+    (at 188.41 66.35 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 44264519-c1ec-4b53-b160-b5578ca3ab36)
+  )
+  (wire
+    (pts
+      (xy 227.78 56.19)
+      (xy 231.59 56.19)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid eabeed5b-f4b5-41cf-afb1-89c823722743)
+  )
+  (global_label
+    "VSYS"
+    (shape bidirectional)
+    (at 231.59 56.19 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 1cb25312-9e2d-4cff-8063-27e343e8480a)
+  )
+  (wire
+    (pts
+      (xy 227.78 58.73)
+      (xy 231.59 58.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 000a0dcd-37a2-4e0e-bc6d-6672effa618e)
+  )
+  (global_label
+    "VBAT"
+    (shape bidirectional)
+    (at 231.59 58.73 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid e0926723-281b-46eb-b031-ff524bade3a9)
+  )
+  (wire
+    (pts
+      (xy 227.78 61.27)
+      (xy 231.59 61.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c264100b-91e9-4464-afaa-bb1ec9abef7b)
+  )
+  (global_label
+    "SYS_OK"
+    (shape bidirectional)
+    (at 231.59 61.27 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid fb8246c9-d175-4865-90ba-6998fbe48fe9)
+  )
+  (symbol
+    (lib_id "PortalBlocks:PD_Sink_Ctrl")
+    (at 55.00 150.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid a65d1234-c164-4c64-bfda-cd13d15bed48)
+    (property
+      "Reference"
+      "U3"
+      (at 57.54 146.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "HUSB238A-BB001-QN16R PD sink (GPIO/I2C)"
+      (at 57.54 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.45x1.45mm"
+      (at 55.00 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 55.00 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      "HUSB238A-BB001-QN16R"
+      (at 55.00 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid ab367849-44cc-4d18-be10-7905fa0e9e4f)
+    )
+    (pin
+      "L2"
+      (uuid faa450ef-fdb9-4f15-817c-8eedac8ebd08)
+    )
+    (pin
+      "L3"
+      (uuid dd85a7e1-e43f-4e2c-8768-65c5193bba78)
+    )
+    (pin
+      "L4"
+      (uuid ad35bce6-b451-4c62-b13d-cc3593e21087)
+    )
+    (pin
+      "R1"
+      (uuid e6dcf672-251f-404b-aedc-715f83a7cda7)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "U3")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 37.22 147.46)
+      (xy 33.41 147.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 200feaa7-2acc-4587-93de-0850e26666a1)
+  )
+  (global_label
+    "CC1"
+    (shape bidirectional)
+    (at 33.41 147.46 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid df5c1229-7e2c-408c-bc7d-d4ee29e6a7c7)
+  )
+  (wire
+    (pts
+      (xy 37.22 150.00)
+      (xy 33.41 150.00)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 38e278ce-6105-4c40-b06a-5dcd3cd071fe)
+  )
+  (global_label
+    "CC2"
+    (shape bidirectional)
+    (at 33.41 150.00 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 8662205d-994d-49b2-9bb3-cf145b1e13ca)
+  )
+  (wire
+    (pts
+      (xy 37.22 152.54)
+      (xy 33.41 152.54)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 849076c4-7bdb-4820-aaeb-ebf90e1fba23)
+  )
+  (global_label
+    "VBUS"
+    (shape bidirectional)
+    (at 33.41 152.54 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 57433f51-5c00-4fb3-ae9e-a066ba559035)
+  )
+  (wire
+    (pts
+      (xy 37.22 155.08)
+      (xy 33.41 155.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 45d1ba34-5096-4d44-a55e-0187a5a6f484)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 33.41 155.08 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 706ea779-ef2e-4b2a-bbd4-df11adf65699)
+  )
+  (wire
+    (pts
+      (xy 72.78 147.46)
+      (xy 76.59 147.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 202f2f44-f95b-43e4-9057-344c0454f7aa)
+  )
+  (global_label
+    "PD_STAT"
+    (shape bidirectional)
+    (at 76.59 147.46 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid b6ec83ce-c7a1-4efa-90f2-d1708d3dad36)
+  )
+  (text
+    "PD sink controller negotiates >5V contracts for faster charging / run-while-charging headroom.\nWithout it: 5.1k Rd = Type-C current only, 5V/3A = 15W max. Jose decides if 15W is enough;\nblock stays so the option exists. Exact MPN + VBUS voltage handling TBD vs charger input range."
+    (at 20.00 175.00 0)
+    (effects
+      (font
+        (size 1.78 1.78)
+      )
+      (justify left top)
+    )
+    (uuid 0f468780-a293-4219-bab6-549c2b666563)
+  )
+  (symbol
+    (lib_id "PortalBlocks:FuelGauge_BQ27")
+    (at 225.00 150.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 5c65ab45-0f1d-4d81-a717-3c68e34b17eb)
+    (property
+      "Reference"
+      "U4"
+      (at 227.54 146.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "BQ27220YZFR fuel gauge CEDV — custom 4.45V profile reqd"
+      (at 227.54 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 225.00 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 225.00 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      "BQ27220YZFR (candidate, see README)"
+      (at 225.00 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid cb8136da-76ca-45d2-9bd2-8658e9a66299)
+    )
+    (pin
+      "L2"
+      (uuid 350d439f-7edb-475d-99d3-fa9ace7d6f0b)
+    )
+    (pin
+      "L3"
+      (uuid d409004b-0931-4f9a-8562-71b0e0345b22)
+    )
+    (pin
+      "L4"
+      (uuid 5cb82e32-bce4-4773-9069-0549ed9cfdf8)
+    )
+    (pin
+      "L5"
+      (uuid 3c98cb4e-1541-48d3-a39a-380313aab151)
+    )
+    (pin
+      "R1"
+      (uuid 3ad04043-9974-4fd2-9af4-8ad65a523034)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "U4")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 207.22 146.19)
+      (xy 203.41 146.19)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid f2c120db-3264-4fd1-80d3-57ef90f08684)
+  )
+  (global_label
+    "VBAT"
+    (shape bidirectional)
+    (at 203.41 146.19 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 48e58123-3488-4fff-aa3a-fe5fd4508241)
+  )
+  (wire
+    (pts
+      (xy 207.22 148.73)
+      (xy 203.41 148.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 7627834f-7072-475e-b3e6-df4fa3aa46b2)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 203.41 148.73 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 4b10ac43-2204-4243-a113-d4b0a287e989)
+  )
+  (wire
+    (pts
+      (xy 207.22 151.27)
+      (xy 203.41 151.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 0caf862b-6156-478b-91ac-db30d3f12512)
+  )
+  (global_label
+    "I2C_SCL"
+    (shape bidirectional)
+    (at 203.41 151.27 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 0fcfd47e-52d0-404a-b272-000f62387b7f)
+  )
+  (wire
+    (pts
+      (xy 207.22 153.81)
+      (xy 203.41 153.81)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 4915e520-7d21-4987-b6d7-c55527ea4615)
+  )
+  (global_label
+    "I2C_SDA"
+    (shape bidirectional)
+    (at 203.41 153.81 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid c369af29-3abc-48c4-80f5-58c43c158cf8)
+  )
+  (wire
+    (pts
+      (xy 207.22 156.35)
+      (xy 203.41 156.35)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 388326af-95ab-4c6d-a95a-c029db366a90)
+  )
+  (global_label
+    "BAT_NTC"
+    (shape bidirectional)
+    (at 203.41 156.35 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid f1958415-9352-4587-b89c-74ed7b73042f)
+  )
+  (wire
+    (pts
+      (xy 242.78 146.19)
+      (xy 246.59 146.19)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid f88cfb38-d548-4fd2-9361-684f09fec405)
+  )
+  (global_label
+    "FG_ALERT"
+    (shape bidirectional)
+    (at 246.59 146.19 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 19c2758c-379d-45e8-99d0-06ffb73c0096)
+  )
+  (symbol
+    (lib_id "PortalBlocks:BatteryConn_DONOR")
+    (at 140.00 150.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid cb8721aa-0b64-4a3b-a20b-e552a7359876)
+    (property
+      "Reference"
+      "J2"
+      (at 142.54 146.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "Battery connector [DONOR type/pinout: B+/B-/NTC/ID?]"
+      (at 142.54 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 140.00 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 140.00 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 140.00 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid 464aff68-fba4-4ea2-bd85-29e352f6a199)
+    )
+    (pin
+      "L2"
+      (uuid e6154866-5abb-4ce3-b706-c4287c66d999)
+    )
+    (pin
+      "L3"
+      (uuid bf8ac3e6-1ffe-4774-8041-b1a53e964ac3)
+    )
+    (pin
+      "L4"
+      (uuid d16623de-08fa-4f55-9884-f16a548cdda7)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "J2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 122.22 147.46)
+      (xy 118.41 147.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid f126b35f-d24d-40fe-a273-ecad94e97c20)
+  )
+  (global_label
+    "VBAT"
+    (shape bidirectional)
+    (at 118.41 147.46 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 22e650b7-731a-46f8-b131-d179e660a057)
+  )
+  (wire
+    (pts
+      (xy 122.22 150.00)
+      (xy 118.41 150.00)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 74d9423b-fbfc-4740-8be4-70f0df9dc982)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 118.41 150.00 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 00e3bc2b-9c4b-4407-bb27-35bbebbd77f5)
+  )
+  (wire
+    (pts
+      (xy 122.22 152.54)
+      (xy 118.41 152.54)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 833ed612-5c81-4829-995a-3caec8973711)
+  )
+  (global_label
+    "BAT_NTC"
+    (shape bidirectional)
+    (at 118.41 152.54 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid dd8b625c-c8b3-4a60-bdf4-b519479c801f)
+  )
+  (wire
+    (pts
+      (xy 122.22 155.08)
+      (xy 118.41 155.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2a29e9ef-95ed-4655-a3ea-e9aaa563509e)
+  )
+  (global_label
+    "BAT_ID"
+    (shape bidirectional)
+    (at 118.41 155.08 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 978fd675-cd5f-4e1a-8435-4f67d87f9f4f)
+  )
+  (symbol
+    (lib_id "PortalBlocks:Boost_5V")
+    (at 300.00 45.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid ef26a9e7-fc72-4593-8cea-d546e0dfa02a)
+    (property
+      "Reference"
+      "U5"
+      (at 302.54 41.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "TPS61088RHLR BOOST VSYS->5V ~3A"
+      (at 302.54 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 300.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 300.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      "TPS61088RHLR"
+      (at 300.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid 14fd5876-8328-46cf-8708-7509ea3124e5)
+    )
+    (pin
+      "L2"
+      (uuid 953d7bf1-55aa-47b6-a506-695019286626)
+    )
+    (pin
+      "L3"
+      (uuid bce3f612-2a4f-4374-9b28-5fced4b75297)
+    )
+    (pin
+      "R1"
+      (uuid 4fd808c9-d7d8-4b44-aeee-70b7b822ce8c)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "U5")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 282.22 43.73)
+      (xy 278.41 43.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b147ea16-d10d-4295-a17d-5110cf15fad7)
+  )
+  (global_label
+    "VSYS"
+    (shape bidirectional)
+    (at 278.41 43.73 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid ea14cd54-2774-436f-a9fc-133e1abd7ba3)
+  )
+  (wire
+    (pts
+      (xy 282.22 46.27)
+      (xy 278.41 46.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d72860f5-e28b-4700-98ea-59e445ea230b)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 278.41 46.27 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 210451d3-2197-4283-8ca5-00c8df5b5da7)
+  )
+  (wire
+    (pts
+      (xy 282.22 48.81)
+      (xy 278.41 48.81)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ae244a60-2d20-45a3-bc24-2e50f9194699)
+  )
+  (global_label
+    "SYS_OK"
+    (shape bidirectional)
+    (at 278.41 48.81 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 7b10eb3e-d6c2-4cb4-9e60-8a8b1b43c615)
+  )
+  (wire
+    (pts
+      (xy 317.78 43.73)
+      (xy 321.59 43.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a8e2c2a1-c59b-4d34-ba8a-7c7c0235580b)
+  )
+  (global_label
+    "VDD_5V"
+    (shape bidirectional)
+    (at 321.59 43.73 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid bfcae598-6da2-4503-a93c-3898533cafec)
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 360.00 45.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 4fc39ffa-5c28-4ccf-b636-9dbd0bfd711a)
+    (property
+      "Reference"
+      "C1"
+      (at 362.54 41.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "100nF"
+      (at 362.54 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Capacitor_SMD:C_0603_1608Metric"
+      (at 360.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 360.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 360.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid b11f8d9e-4768-4ef4-ae65-a93f853b46c6)
+    )
+    (pin
+      "2"
+      (uuid 9178eca2-5e51-4c9c-854a-25c194e3a03b)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "C1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 360.00 41.19)
+      (xy 360.00 37.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 92fefe28-4f80-4f4b-9c30-52c30bdc14ff)
+  )
+  (global_label
+    "VDD_5V"
+    (shape bidirectional)
+    (at 360.00 37.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 8a293fda-21dd-47c3-ad65-09e90c8860bd)
+  )
+  (wire
+    (pts
+      (xy 360.00 48.81)
+      (xy 360.00 52.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d591525b-daa8-4b30-88ae-1980d68be620)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 360.00 52.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 9f58dbef-6c4c-4616-9ea4-e910805f95d3)
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 385.00 45.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 48a07729-2d76-40f9-a1de-3a72e882039a)
+    (property
+      "Reference"
+      "C2"
+      (at 387.54 41.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "10uF"
+      (at 387.54 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Capacitor_SMD:C_0603_1608Metric"
+      (at 385.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 385.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 385.00 45.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid 81a9c3bb-62bc-4e30-83d9-ce6ba9f3ce65)
+    )
+    (pin
+      "2"
+      (uuid 48c3f1aa-123d-41ca-a7ea-8b1a5e654dbf)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "C2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 385.00 41.19)
+      (xy 385.00 37.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 42c255f3-a25b-4f61-b8a0-9ee3f352cf5b)
+  )
+  (global_label
+    "VDD_5V"
+    (shape bidirectional)
+    (at 385.00 37.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 623e4986-e5cc-4340-bc29-6bb133242374)
+  )
+  (wire
+    (pts
+      (xy 385.00 48.81)
+      (xy 385.00 52.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid df7d1077-f142-4e48-81c7-6a29cdc88977)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 385.00 52.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid c46cb100-3abf-4771-9ca7-0e451f7118e1)
+  )
+  (symbol
+    (lib_id "PortalBlocks:Buck_VDD_3V3")
+    (at 300.00 90.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 997f5212-be42-4fb8-b93b-905cb8abc0f5)
+    (property
+      "Reference"
+      "U6"
+      (at 302.54 86.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "TPS62826DMQR buck 3.3V 3A"
+      (at 302.54 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 300.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 300.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      "TPS62826DMQR"
+      (at 300.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid 8a2af020-a818-4b8b-bbe7-c3fe7cc6a2f7)
+    )
+    (pin
+      "L2"
+      (uuid e71a8bf1-e32b-43bb-b407-ff24a466f648)
+    )
+    (pin
+      "L3"
+      (uuid e544430c-41d8-4a55-9a88-c843841c677e)
+    )
+    (pin
+      "R1"
+      (uuid 481b2ccd-67ef-4ba0-b52f-0a43555dfb73)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "U6")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 282.22 88.73)
+      (xy 278.41 88.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 64876480-a72a-44fe-8918-8abf79f6e7d4)
+  )
+  (global_label
+    "VSYS"
+    (shape bidirectional)
+    (at 278.41 88.73 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 69f15c2a-2ee4-45d5-b201-557be5108fdf)
+  )
+  (wire
+    (pts
+      (xy 282.22 91.27)
+      (xy 278.41 91.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid fcdfa563-ea13-4a7e-adb3-c2d4560473de)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 278.41 91.27 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 01b67aac-ddab-476e-b3df-b703aa9821fb)
+  )
+  (wire
+    (pts
+      (xy 282.22 93.81)
+      (xy 278.41 93.81)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 0b5f0400-2c59-4391-896c-83b153c490b7)
+  )
+  (global_label
+    "SYS_OK"
+    (shape bidirectional)
+    (at 278.41 93.81 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 9ad7fe46-1145-4e78-af92-64f206a52bb5)
+  )
+  (wire
+    (pts
+      (xy 317.78 88.73)
+      (xy 321.59 88.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 9d85489d-0ecf-44f3-9715-552ceab621e1)
+  )
+  (global_label
+    "VDD_3V3"
+    (shape bidirectional)
+    (at 321.59 88.73 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 8571e327-b194-4116-92b0-2469f9d2da96)
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 360.00 90.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 23b0c636-e311-4b70-9d44-a01437c975ed)
+    (property
+      "Reference"
+      "C3"
+      (at 362.54 86.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "100nF"
+      (at 362.54 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Capacitor_SMD:C_0603_1608Metric"
+      (at 360.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 360.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 360.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid a73b999d-208c-44d8-9bda-6b3929e9e556)
+    )
+    (pin
+      "2"
+      (uuid 34a84efd-8117-493e-8d30-8dae3b334fa1)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "C3")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 360.00 86.19)
+      (xy 360.00 82.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b48027b2-fb5b-40da-a93c-ac83d43cfc04)
+  )
+  (global_label
+    "VDD_3V3"
+    (shape bidirectional)
+    (at 360.00 82.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 6e14087b-5d84-48a0-8fc0-44ab36348b55)
+  )
+  (wire
+    (pts
+      (xy 360.00 93.81)
+      (xy 360.00 97.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 676671e2-2718-4615-a0c2-75665914131a)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 360.00 97.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 2969a8b8-b0a4-46d0-9da1-403858aef439)
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 385.00 90.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid dc5688de-7f1d-4b48-8c2d-7fc9a228f15b)
+    (property
+      "Reference"
+      "C4"
+      (at 387.54 86.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "10uF"
+      (at 387.54 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Capacitor_SMD:C_0603_1608Metric"
+      (at 385.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 385.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 385.00 90.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid 0100d568-9280-484d-bc3a-ff06d71f46e5)
+    )
+    (pin
+      "2"
+      (uuid 73811384-3945-4b31-87a5-ef7f50bd26b2)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "C4")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 385.00 86.19)
+      (xy 385.00 82.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b2651510-77ea-40c8-a4da-fb2d44bfd936)
+  )
+  (global_label
+    "VDD_3V3"
+    (shape bidirectional)
+    (at 385.00 82.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 3ba1d195-ab25-4c91-9b0f-55856f085669)
+  )
+  (wire
+    (pts
+      (xy 385.00 93.81)
+      (xy 385.00 97.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 97135b83-0fa0-4ae8-892c-f76890a9adfb)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 385.00 97.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 928adfe9-a701-4c15-92d6-0c96e0437339)
+  )
+  (symbol
+    (lib_id "PortalBlocks:Buck_VDD_1V8")
+    (at 300.00 135.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 447fc23e-55ee-4813-af8f-107eb7b81e07)
+    (property
+      "Reference"
+      "U7"
+      (at 302.54 131.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "TPS62826DMQR buck 1.8V 3A"
+      (at 302.54 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 300.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 300.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      "TPS62826DMQR"
+      (at 300.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid 08278f1e-4a78-4ed1-82e8-322cf788ce24)
+    )
+    (pin
+      "L2"
+      (uuid 9233b30f-f0d0-4cd8-ae73-7e4b05caa51c)
+    )
+    (pin
+      "L3"
+      (uuid d4b98a9e-1278-4018-8619-4c780e613e48)
+    )
+    (pin
+      "R1"
+      (uuid 53d83b72-5205-434a-a795-d8c58a6b9697)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "U7")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 282.22 133.73)
+      (xy 278.41 133.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 557de5d7-59ea-4309-9fc5-8bce24190dab)
+  )
+  (global_label
+    "VSYS"
+    (shape bidirectional)
+    (at 278.41 133.73 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid f9495e4d-d974-4f1c-a441-2ed0b41e1fac)
+  )
+  (wire
+    (pts
+      (xy 282.22 136.27)
+      (xy 278.41 136.27)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 895223b5-9b93-41f2-991a-01322c15ee73)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 278.41 136.27 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 8c3e0339-5e82-43b5-8ae2-246517fa7a20)
+  )
+  (wire
+    (pts
+      (xy 282.22 138.81)
+      (xy 278.41 138.81)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e93955d7-5498-45a0-b18f-cde5111668e8)
+  )
+  (global_label
+    "SYS_OK"
+    (shape bidirectional)
+    (at 278.41 138.81 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 78366697-b12a-4112-b147-72a7a90c8902)
+  )
+  (wire
+    (pts
+      (xy 317.78 133.73)
+      (xy 321.59 133.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 6e78852c-f9d3-4911-8dba-8e2271f54298)
+  )
+  (global_label
+    "VDD_1V8"
+    (shape bidirectional)
+    (at 321.59 133.73 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 1b89282a-6622-4fd2-802f-f72c2d09f8cf)
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 360.00 135.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid e7ccaf42-32a8-4e23-86fd-9cc70638172f)
+    (property
+      "Reference"
+      "C5"
+      (at 362.54 131.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "100nF"
+      (at 362.54 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Capacitor_SMD:C_0603_1608Metric"
+      (at 360.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 360.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 360.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid f84aeeb2-cbe8-4d2a-a01d-1b272dda64b7)
+    )
+    (pin
+      "2"
+      (uuid b60134ba-b39b-436d-b42e-ccd432e5f4f0)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "C5")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 360.00 131.19)
+      (xy 360.00 127.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b9aaf855-415c-426d-8fd4-51fc62db8191)
+  )
+  (global_label
+    "VDD_1V8"
+    (shape bidirectional)
+    (at 360.00 127.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid b0158dee-6d61-4d4f-961c-afde22cd543e)
+  )
+  (wire
+    (pts
+      (xy 360.00 138.81)
+      (xy 360.00 142.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 196acb28-3522-4227-bde9-4ca1184af24c)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 360.00 142.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 4c109644-a29d-4c4f-a4f6-79976619e86c)
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 385.00 135.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 2b780ba4-c5a0-4ff5-b34c-9191610f03a3)
+    (property
+      "Reference"
+      "C6"
+      (at 387.54 131.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "10uF"
+      (at 387.54 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      "Capacitor_SMD:C_0603_1608Metric"
+      (at 385.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 385.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 385.00 135.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "1"
+      (uuid 0385c714-b663-4d35-a8e3-a07b73c63466)
+    )
+    (pin
+      "2"
+      (uuid 1327f726-0971-4abf-ba5f-867211438c03)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/c4f33771-5d3d-4b5b-96e8-995ff6b82c45"
+          (reference "C6")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 385.00 131.19)
+      (xy 385.00 127.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 90b8ca8f-b350-4e54-bc69-5cf4d0c5762d)
+  )
+  (global_label
+    "VDD_1V8"
+    (shape bidirectional)
+    (at 385.00 127.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 3a426d10-6bd5-4cb1-a861-9a3ac023f828)
+  )
+  (wire
+    (pts
+      (xy 385.00 138.81)
+      (xy 385.00 142.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 99c0271a-d526-4f5a-8efc-3953f2c82f94)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 385.00 142.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid c0824c86-52c1-411e-b59e-e34310a16be7)
+  )
+  (text
+    "Notes: VDD_5V BOOST feeds motor driver, speaker amps, backlight-boost input, and possibly the SoM\n(if module wants regulated 5V in, size boost ~3A class — module input spec TBD, see 02_som).\nSoM makes own core rails. Ship-mode/low-battery cutoff + soft sequencing TBD.\nSwitching nodes away from RF/MIPI/antenna keep-out."
+    (at 20.00 215.00 0)
+    (effects
+      (font
+        (size 1.78 1.78)
+      )
+      (justify left top)
+    )
+    (uuid 81eb4fe4-9ca7-4577-b052-d541c0091bb4)
+  )
+  (sheet_instances
+    (path
+      "/"
+      (page "1")
+    )
+  )
+)

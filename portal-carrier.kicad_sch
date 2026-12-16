@@ -1,0 +1,374 @@
+(kicad_sch
+  (version 20230121)
+  (generator portal_gen)
+  (uuid 3de3d795-f615-4155-8621-178fa44af9a8)
+  (paper "A3")
+  (title_block
+    (title "PS Portal Custom Carrier — Root")
+    (company "PS Portal Custom Mainboard — Jose Juan Paulino")
+    (comment 1 "Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent.")
+    (comment 2 "All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC.")
+  )
+  (lib_symbols)
+  (text
+    "PS PORTAL CUSTOM CARRIER — RK3576 SoM (8GB RAM, 64-128GB eMMC, Wi-Fi 6 on module)\nPre-donor starter schematic. [DONOR] items measured from physical unit — do not invent.\nAll parts via PCBWay BOM turnkey. Board outline/shape [DONOR]."
+    (at 20.00 15.00 0)
+    (effects
+      (font
+        (size 1.78 1.78)
+      )
+      (justify left top)
+    )
+    (uuid a1ad0111-dd68-4b11-a346-9c4a7fb3a6ba)
+  )
+  (sheet
+    (at 40 45.00)
+    (size 90 28)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid c4f33771-5d3d-4b5b-96e8-995ff6b82c45)
+    (property
+      "Sheetname"
+      "01_power"
+      (at 40 44.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property
+      "Sheetfile"
+      "01_power.kicad_sch"
+      (at 40 74.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8"
+          (page "2")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 40 83.00)
+    (size 90 28)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 0dd2a694-1643-4a5b-b345-b71632d5d33b)
+    (property
+      "Sheetname"
+      "02_som"
+      (at 40 82.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property
+      "Sheetfile"
+      "02_som.kicad_sch"
+      (at 40 112.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8"
+          (page "3")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 40 121.00)
+    (size 90 28)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid f64bcacd-fbf9-43b8-b4b9-2d0604f292c2)
+    (property
+      "Sheetname"
+      "03_display"
+      (at 40 120.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property
+      "Sheetfile"
+      "03_display.kicad_sch"
+      (at 40 150.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8"
+          (page "4")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 40 159.00)
+    (size 90 28)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 430e73bd-3573-4868-bcf6-3b8cb9750977)
+    (property
+      "Sheetname"
+      "04_controls"
+      (at 40 158.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property
+      "Sheetfile"
+      "04_controls.kicad_sch"
+      (at 40 188.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8"
+          (page "5")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 40 197.00)
+    (size 90 28)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 7908b8fb-28e3-473a-ac3e-dc726ae2d044)
+    (property
+      "Sheetname"
+      "05_storage"
+      (at 40 196.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property
+      "Sheetfile"
+      "05_storage.kicad_sch"
+      (at 40 226.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8"
+          (page "6")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 40 235.00)
+    (size 90 28)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 30ca39ca-e1ad-4894-a733-3fbd5d8e3d31)
+    (property
+      "Sheetname"
+      "06_audio"
+      (at 40 234.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property
+      "Sheetfile"
+      "06_audio.kicad_sch"
+      (at 40 264.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8"
+          (page "7")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 40 273.00)
+    (size 90 28)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 7986f0cd-5297-48df-9687-7bb6d6aff9a5)
+    (property
+      "Sheetname"
+      "07_rf"
+      (at 40 272.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property
+      "Sheetfile"
+      "07_rf.kicad_sch"
+      (at 40 302.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8"
+          (page "8")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 40 311.00)
+    (size 90 28)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid f8190abc-47b1-4efe-a3ae-1a818cb7888d)
+    (property
+      "Sheetname"
+      "08_io_misc"
+      (at 40 310.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property
+      "Sheetfile"
+      "08_io_misc.kicad_sch"
+      (at 40 340.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8"
+          (page "9")
+        )
+      )
+    )
+  )
+  (sheet_instances
+    (path
+      "/"
+      (page "1")
+    )
+  )
+)

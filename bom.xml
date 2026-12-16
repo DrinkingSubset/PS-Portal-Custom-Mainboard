@@ -1,0 +1,2407 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/hatch/workspace/ps-portal-pcb/kicad/portal-carrier/portal-carrier.kicad_sch</source>
+    <date>Wed Dec 16 14:47:07 2026</date>
+    <tool>Eeschema 7.0.11+dfsg-1build4</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>PS Portal Custom Carrier — Root</title>
+        <company>PS Portal Custom Mainboard — Jose Juan Paulino</company>
+        <rev/>
+        <date/>
+        <source>portal-carrier.kicad_sch</source>
+        <comment number="1" value="Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent."/>
+        <comment number="2" value="All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC."/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/">
+      <title_block>
+        <title>01_power — USB-C PD, charger, fuel gauge, rails</title>
+        <company>PS Portal Custom Mainboard — Jose Juan Paulino</company>
+        <rev/>
+        <date/>
+        <source>01_power.kicad_sch</source>
+        <comment number="1" value="Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent."/>
+        <comment number="2" value="All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC."/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/">
+      <title_block>
+        <title>02_som — RK3576 module + SPI NOR bootloader</title>
+        <company>PS Portal Custom Mainboard — Jose Juan Paulino</company>
+        <rev/>
+        <date/>
+        <source>02_som.kicad_sch</source>
+        <comment number="1" value="Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent."/>
+        <comment number="2" value="All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC."/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/03_display/" tstamps="/f64bcacd-fbf9-43b8-b4b9-2d0604f292c2/">
+      <title_block>
+        <title>03_display — stock MIPI panel [DONOR]</title>
+        <company>PS Portal Custom Mainboard — Jose Juan Paulino</company>
+        <rev/>
+        <date/>
+        <source>03_display.kicad_sch</source>
+        <comment number="1" value="Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent."/>
+        <comment number="2" value="All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC."/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/04_controls/" tstamps="/430e73bd-3573-4868-bcf6-3b8cb9750977/">
+      <title_block>
+        <title>04_controls — stock controls [DONOR]</title>
+        <company>PS Portal Custom Mainboard — Jose Juan Paulino</company>
+        <rev/>
+        <date/>
+        <source>04_controls.kicad_sch</source>
+        <comment number="1" value="Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent."/>
+        <comment number="2" value="All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC."/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/05_storage/" tstamps="/7908b8fb-28e3-473a-ac3e-dc726ae2d044/">
+      <title_block>
+        <title>05_storage — external microSD</title>
+        <company>PS Portal Custom Mainboard — Jose Juan Paulino</company>
+        <rev/>
+        <date/>
+        <source>05_storage.kicad_sch</source>
+        <comment number="1" value="Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent."/>
+        <comment number="2" value="All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC."/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/06_audio/" tstamps="/30ca39ca-e1ad-4894-a733-3fbd5d8e3d31/">
+      <title_block>
+        <title>06_audio — I2S codec, headphones, speakers</title>
+        <company>PS Portal Custom Mainboard — Jose Juan Paulino</company>
+        <rev/>
+        <date/>
+        <source>06_audio.kicad_sch</source>
+        <comment number="1" value="Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent."/>
+        <comment number="2" value="All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC."/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="8" name="/07_rf/" tstamps="/7986f0cd-5297-48df-9687-7bb6d6aff9a5/">
+      <title_block>
+        <title>07_rf — stock antennas intact, Wi-Fi 6</title>
+        <company>PS Portal Custom Mainboard — Jose Juan Paulino</company>
+        <rev/>
+        <date/>
+        <source>07_rf.kicad_sch</source>
+        <comment number="1" value="Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent."/>
+        <comment number="2" value="All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC."/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="9" name="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/">
+      <title_block>
+        <title>08_io_misc — debug, LEDs, buttons</title>
+        <company>PS Portal Custom Mainboard — Jose Juan Paulino</company>
+        <rev/>
+        <date/>
+        <source>08_io_misc.kicad_sch</source>
+        <comment number="1" value="Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent."/>
+        <comment number="2" value="All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC."/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>4fc39ffa-5c28-4ccf-b636-9dbd0bfd711a</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>48a07729-2d76-40f9-a1de-3a72e882039a</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>23b0c636-e311-4b70-9d44-a01437c975ed</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>dc5688de-7f1d-4b48-8c2d-7fc9a228f15b</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>e7ccaf42-32a8-4e23-86fd-9cc70638172f</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>2b780ba4-c5a0-4ff5-b34c-9191610f03a3</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>USB-C receptacle TYPE-C-31-M-12 (stock position [DONOR])</value>
+      <footprint>Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12</footprint>
+      <fields>
+        <field name="MPN">TYPE-C-31-M-12</field>
+      </fields>
+      <libsource lib="Connector" part="USB_C_Receptacle_USB2.0_16P" description="USB 2.0-only 16P Type-C Receptacle connector"/>
+      <property name="MPN" value="TYPE-C-31-M-12"/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <property name="ki_description" value="USB 2.0-only 16P Type-C Receptacle connector"/>
+      <property name="ki_keywords" value="usb universal serial bus type-C USB2.0"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>ae173f3d-079e-4eee-9534-766bd8a3594e</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>Battery connector [DONOR type/pinout: B+/B-/NTC/ID?]</value>
+      <libsource lib="PortalBlocks" part="BatteryConn_DONOR" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>cb8721aa-0b64-4a3b-a20b-e552a7359876</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>5.1k Rd (sink)</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>2011503b-2584-4b9f-93d6-1ff8508152af</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>5.1k Rd (sink)</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>d065ab83-8d85-41bc-b995-f4472303f661</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>USBLC6-2SC6 ESD USB low-cap</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="MPN">USBLC6-2SC6</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="ESD_USB" description=""/>
+      <property name="MPN" value="USBLC6-2SC6"/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>57177ca1-12f3-4db1-9489-b2fef38872ee</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>BQ25895RTWR charger/power-path, VREG prog to 4.45V</value>
+      <footprint>Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm</footprint>
+      <fields>
+        <field name="MPN">BQ25895RTWR</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="Charger_BQ25" description=""/>
+      <property name="MPN" value="BQ25895RTWR"/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>361db0aa-5f50-46a2-925d-f6befde3f530</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>HUSB238A-BB001-QN16R PD sink (GPIO/I2C)</value>
+      <footprint>Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.45x1.45mm</footprint>
+      <fields>
+        <field name="MPN">HUSB238A-BB001-QN16R</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="PD_Sink_Ctrl" description=""/>
+      <property name="MPN" value="HUSB238A-BB001-QN16R"/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>a65d1234-c164-4c64-bfda-cd13d15bed48</tstamps>
+    </comp>
+    <comp ref="U4">
+      <value>BQ27220YZFR fuel gauge CEDV — custom 4.45V profile reqd</value>
+      <fields>
+        <field name="MPN">BQ27220YZFR (candidate, see README)</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="FuelGauge_BQ27" description=""/>
+      <property name="MPN" value="BQ27220YZFR (candidate, see README)"/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>5c65ab45-0f1d-4d81-a717-3c68e34b17eb</tstamps>
+    </comp>
+    <comp ref="U5">
+      <value>TPS61088RHLR BOOST VSYS-&gt;5V ~3A</value>
+      <fields>
+        <field name="MPN">TPS61088RHLR</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="Boost_5V" description=""/>
+      <property name="MPN" value="TPS61088RHLR"/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>ef26a9e7-fc72-4593-8cea-d546e0dfa02a</tstamps>
+    </comp>
+    <comp ref="U6">
+      <value>TPS62826DMQR buck 3.3V 3A</value>
+      <fields>
+        <field name="MPN">TPS62826DMQR</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="Buck_VDD_3V3" description=""/>
+      <property name="MPN" value="TPS62826DMQR"/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>997f5212-be42-4fb8-b93b-905cb8abc0f5</tstamps>
+    </comp>
+    <comp ref="U7">
+      <value>TPS62826DMQR buck 1.8V 3A</value>
+      <fields>
+        <field name="MPN">TPS62826DMQR</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="Buck_VDD_1V8" description=""/>
+      <property name="MPN" value="TPS62826DMQR"/>
+      <property name="Sheetname" value="01_power"/>
+      <property name="Sheetfile" value="01_power.kicad_sch"/>
+      <sheetpath names="/01_power/" tstamps="/c4f33771-5d3d-4b5b-96e8-995ff6b82c45/"/>
+      <tstamps>447fc23e-55ee-4813-af8f-107eb7b81e07</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>2a587f96-24e7-4832-a725-9cd5090ffcd4</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>3a21064d-31b9-49ed-a2be-3eae2d5873a3</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>6bfcf344-85b8-4555-9c3f-11c7841560a9</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>b2524718-29e4-48d2-9167-5ffc6205d85c</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>100nF reset RC</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>de10806e-38ab-41cb-a91b-d5f709a31ae0</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>WP jumper (lock/unlock bootloader)</value>
+      <libsource lib="PortalBlocks" part="WP_Jumper" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>42d72d43-7678-4f79-91af-ef71c042dd35</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>SPI programming header/pogo</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x08" description="Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>2029cd71-1d7d-48cc-aaba-16303ed51e11</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>10k reset pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>555bda10-ac51-4295-9821-55df56f522e8</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>10k pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>b43a8c99-a8ec-4c28-9a41-72d26e269045</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>10k pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>7b4cbc2d-ad0b-4f50-86da-97f6c4aef1d4</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>10k pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>ce30b98b-ddf3-499a-845e-67c0a83ace4b</tstamps>
+    </comp>
+    <comp ref="U8">
+      <value>RK3576 SoM 8GB/64-128GB (Seeed lead)</value>
+      <libsource lib="PortalBlocks" part="RK3576_Module" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>17f3cd51-c18d-4b01-80ca-23989d26efe6</tstamps>
+    </comp>
+    <comp ref="U9">
+      <value>W25Q128JVSIQ SPI NOR 16MB bootloader</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="MPN">W25Q128JVSIQ</field>
+      </fields>
+      <libsource lib="Memory_Flash" part="W25Q32JVSS" description="32Mb Serial Flash Memory, Standard/Dual/Quad SPI, SOIC-8"/>
+      <property name="MPN" value="W25Q128JVSIQ"/>
+      <property name="Sheetname" value="02_som"/>
+      <property name="Sheetfile" value="02_som.kicad_sch"/>
+      <property name="ki_description" value="32Mb Serial Flash Memory, Standard/Dual/Quad SPI, SOIC-8"/>
+      <property name="ki_keywords" value="flash memory SPI"/>
+      <sheetpath names="/02_som/" tstamps="/0dd2a694-1643-4a5b-b345-b71632d5d33b/"/>
+      <tstamps>abdd7e06-3c6f-45aa-83b3-c51e5540266e</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>Display FPC [DONOR type/pitch/pins/lanes]</value>
+      <libsource lib="PortalBlocks" part="DisplayFPC_DONOR" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="03_display"/>
+      <property name="Sheetfile" value="03_display.kicad_sch"/>
+      <sheetpath names="/03_display/" tstamps="/f64bcacd-fbf9-43b8-b4b9-2d0604f292c2/"/>
+      <tstamps>ea0b005b-419a-40ea-9b10-df8e20189dc9</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>4.7k I2C pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="03_display"/>
+      <property name="Sheetfile" value="03_display.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/03_display/" tstamps="/f64bcacd-fbf9-43b8-b4b9-2d0604f292c2/"/>
+      <tstamps>1c98dd01-9470-4e6c-9039-c3a9e5d3796e</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>4.7k I2C pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="03_display"/>
+      <property name="Sheetfile" value="03_display.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/03_display/" tstamps="/f64bcacd-fbf9-43b8-b4b9-2d0604f292c2/"/>
+      <tstamps>d984e199-e3e2-4087-8ed8-bfb610261ded</tstamps>
+    </comp>
+    <comp ref="U10">
+      <value>Backlight CC boost ~15-40V TBD [DONOR V/I]</value>
+      <libsource lib="PortalBlocks" part="BacklightBoost" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="03_display"/>
+      <property name="Sheetfile" value="03_display.kicad_sch"/>
+      <sheetpath names="/03_display/" tstamps="/f64bcacd-fbf9-43b8-b4b9-2d0604f292c2/"/>
+      <tstamps>35c682cf-520e-49ae-a3e2-f6a5d686e5bc</tstamps>
+    </comp>
+    <comp ref="U11">
+      <value>Panel logic rail TBD [DONOR]</value>
+      <libsource lib="PortalBlocks" part="PanelRail" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="03_display"/>
+      <property name="Sheetfile" value="03_display.kicad_sch"/>
+      <sheetpath names="/03_display/" tstamps="/f64bcacd-fbf9-43b8-b4b9-2d0604f292c2/"/>
+      <tstamps>423ef2a0-d39b-4fe7-bb3d-9fff67368fe9</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>47uF motor bulk</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="04_controls"/>
+      <property name="Sheetfile" value="04_controls.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/04_controls/" tstamps="/430e73bd-3573-4868-bcf6-3b8cb9750977/"/>
+      <tstamps>0e06cf35-1311-4c72-aa1c-594d3cd8af15</tstamps>
+    </comp>
+    <comp ref="C13">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="04_controls"/>
+      <property name="Sheetfile" value="04_controls.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/04_controls/" tstamps="/430e73bd-3573-4868-bcf6-3b8cb9750977/"/>
+      <tstamps>4dd4ed42-fcba-46bc-b404-4f806f0f2cc0</tstamps>
+    </comp>
+    <comp ref="J6">
+      <value>Controls FPC [DONOR pinout]</value>
+      <libsource lib="PortalBlocks" part="ControlsFPC_DONOR" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="04_controls"/>
+      <property name="Sheetfile" value="04_controls.kicad_sch"/>
+      <sheetpath names="/04_controls/" tstamps="/430e73bd-3573-4868-bcf6-3b8cb9750977/"/>
+      <tstamps>660878a1-a69b-4f82-9a9f-a455b3133be7</tstamps>
+    </comp>
+    <comp ref="U12">
+      <value>TCA9535PWR 16-bit I2C GPIO expander</value>
+      <footprint>Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm</footprint>
+      <fields>
+        <field name="MPN">TCA9535PWR</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="GPIOExpander_16b" description=""/>
+      <property name="MPN" value="TCA9535PWR"/>
+      <property name="Sheetname" value="04_controls"/>
+      <property name="Sheetfile" value="04_controls.kicad_sch"/>
+      <sheetpath names="/04_controls/" tstamps="/430e73bd-3573-4868-bcf6-3b8cb9750977/"/>
+      <tstamps>bb879bda-ba96-4d39-8652-19d78c03facc</tstamps>
+    </comp>
+    <comp ref="U13">
+      <value>TLA2528IRTER 8-ch 12-bit I2C ADC, 6 used</value>
+      <footprint>Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.45x1.45mm</footprint>
+      <fields>
+        <field name="MPN">TLA2528IRTER</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="ADC_8ch" description=""/>
+      <property name="MPN" value="TLA2528IRTER"/>
+      <property name="Sheetname" value="04_controls"/>
+      <property name="Sheetfile" value="04_controls.kicad_sch"/>
+      <sheetpath names="/04_controls/" tstamps="/430e73bd-3573-4868-bcf6-3b8cb9750977/"/>
+      <tstamps>ca9e2bc4-2580-4758-b0f7-4080afaf6313</tstamps>
+    </comp>
+    <comp ref="U14">
+      <value>DRV8833PWPR dual H-bridge</value>
+      <footprint>Package_SO:TSSOP-16_4.4x5mm_P0.65mm</footprint>
+      <fields>
+        <field name="MPN">DRV8833PWPR</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="MotorDriver_DRV8833" description=""/>
+      <property name="MPN" value="DRV8833PWPR"/>
+      <property name="Sheetname" value="04_controls"/>
+      <property name="Sheetfile" value="04_controls.kicad_sch"/>
+      <sheetpath names="/04_controls/" tstamps="/430e73bd-3573-4868-bcf6-3b8cb9750977/"/>
+      <tstamps>7d781372-6400-4585-a966-cebded233361</tstamps>
+    </comp>
+    <comp ref="C14">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="05_storage"/>
+      <property name="Sheetfile" value="05_storage.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/05_storage/" tstamps="/7908b8fb-28e3-473a-ac3e-dc726ae2d044/"/>
+      <tstamps>9199e990-3d9b-4223-bc24-59b398858b4c</tstamps>
+    </comp>
+    <comp ref="J7">
+      <value>DM3AT-SF-PEJM5 microSD push-push</value>
+      <footprint>Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5</footprint>
+      <fields>
+        <field name="MPN">DM3AT-SF-PEJM5</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="microSD_Socket" description=""/>
+      <property name="MPN" value="DM3AT-SF-PEJM5"/>
+      <property name="Sheetname" value="05_storage"/>
+      <property name="Sheetfile" value="05_storage.kicad_sch"/>
+      <sheetpath names="/05_storage/" tstamps="/7908b8fb-28e3-473a-ac3e-dc726ae2d044/"/>
+      <tstamps>6a930c4d-124c-485a-a243-08c11dae961f</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>22R series (if needed)</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="05_storage"/>
+      <property name="Sheetfile" value="05_storage.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/05_storage/" tstamps="/7908b8fb-28e3-473a-ac3e-dc726ae2d044/"/>
+      <tstamps>91555e80-4e0e-416d-8aa3-8b4de9c7e748</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>22R series (if needed)</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="05_storage"/>
+      <property name="Sheetfile" value="05_storage.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/05_storage/" tstamps="/7908b8fb-28e3-473a-ac3e-dc726ae2d044/"/>
+      <tstamps>329a8740-57d3-4c61-b798-738834ca2066</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>22R series (if needed)</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="05_storage"/>
+      <property name="Sheetfile" value="05_storage.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/05_storage/" tstamps="/7908b8fb-28e3-473a-ac3e-dc726ae2d044/"/>
+      <tstamps>795ec1c8-5f4f-4ce7-b266-78ad09fe3a2d</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>22R series (if needed)</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="05_storage"/>
+      <property name="Sheetfile" value="05_storage.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/05_storage/" tstamps="/7908b8fb-28e3-473a-ac3e-dc726ae2d044/"/>
+      <tstamps>2d9cda6a-ceb0-4306-986b-398853df1646</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>22R series (if needed)</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="05_storage"/>
+      <property name="Sheetfile" value="05_storage.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/05_storage/" tstamps="/7908b8fb-28e3-473a-ac3e-dc726ae2d044/"/>
+      <tstamps>1699d4d5-cbc8-452c-9f48-294777782a1c</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>22R series (if needed)</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="05_storage"/>
+      <property name="Sheetfile" value="05_storage.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/05_storage/" tstamps="/7908b8fb-28e3-473a-ac3e-dc726ae2d044/"/>
+      <tstamps>b75dcc04-6eeb-4a67-b770-000daae4a628</tstamps>
+    </comp>
+    <comp ref="R15">
+      <value>10k card-detect pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="05_storage"/>
+      <property name="Sheetfile" value="05_storage.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/05_storage/" tstamps="/7908b8fb-28e3-473a-ac3e-dc726ae2d044/"/>
+      <tstamps>b35a62b4-50cd-4590-911b-5b99502bb728</tstamps>
+    </comp>
+    <comp ref="U15">
+      <value>TPD4E05U06DQAR ESD microSD (x2 for 6 lines)</value>
+      <fields>
+        <field name="MPN">TPD4E05U06DQAR</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="ESD_SD" description=""/>
+      <property name="MPN" value="TPD4E05U06DQAR"/>
+      <property name="Sheetname" value="05_storage"/>
+      <property name="Sheetfile" value="05_storage.kicad_sch"/>
+      <sheetpath names="/05_storage/" tstamps="/7908b8fb-28e3-473a-ac3e-dc726ae2d044/"/>
+      <tstamps>4e894e55-3066-4c5d-8e35-78ff8af449d9</tstamps>
+    </comp>
+    <comp ref="J8">
+      <value>3.5mm jack SJ-3523-SMT (stock position [DONOR], verify pads)</value>
+      <footprint>Connector_Audio:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal</footprint>
+      <fields>
+        <field name="MPN">SJ-3523-SMT</field>
+      </fields>
+      <libsource lib="Connector_Audio" part="AudioJack3" description="Audio Jack, 3 Poles (Stereo / TRS)"/>
+      <property name="MPN" value="SJ-3523-SMT"/>
+      <property name="Sheetname" value="06_audio"/>
+      <property name="Sheetfile" value="06_audio.kicad_sch"/>
+      <property name="ki_description" value="Audio Jack, 3 Poles (Stereo / TRS)"/>
+      <property name="ki_keywords" value="audio jack receptacle stereo headphones phones TRS connector"/>
+      <sheetpath names="/06_audio/" tstamps="/30ca39ca-e1ad-4894-a733-3fbd5d8e3d31/"/>
+      <tstamps>f727091c-5597-454d-a354-c909e835a4c4</tstamps>
+    </comp>
+    <comp ref="SP1">
+      <value>Stock speaker L [DONOR]</value>
+      <libsource lib="PortalBlocks" part="Speaker_L" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="06_audio"/>
+      <property name="Sheetfile" value="06_audio.kicad_sch"/>
+      <sheetpath names="/06_audio/" tstamps="/30ca39ca-e1ad-4894-a733-3fbd5d8e3d31/"/>
+      <tstamps>0897f69b-33a2-469a-a9e5-83121226fbcf</tstamps>
+    </comp>
+    <comp ref="SP2">
+      <value>Stock speaker R [DONOR]</value>
+      <libsource lib="PortalBlocks" part="Speaker_R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="06_audio"/>
+      <property name="Sheetfile" value="06_audio.kicad_sch"/>
+      <sheetpath names="/06_audio/" tstamps="/30ca39ca-e1ad-4894-a733-3fbd5d8e3d31/"/>
+      <tstamps>c0209281-73b7-42c8-a834-be1da64abaeb</tstamps>
+    </comp>
+    <comp ref="U16">
+      <value>ES8388 I2S codec + HP amp (MCLK TBD vs module)</value>
+      <footprint>Package_SO:SSOP-28_5.3x10.2mm_P0.65mm</footprint>
+      <fields>
+        <field name="MPN">ES8388</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="AudioCodec" description=""/>
+      <property name="MPN" value="ES8388"/>
+      <property name="Sheetname" value="06_audio"/>
+      <property name="Sheetfile" value="06_audio.kicad_sch"/>
+      <sheetpath names="/06_audio/" tstamps="/30ca39ca-e1ad-4894-a733-3fbd5d8e3d31/"/>
+      <tstamps>28e8ec3e-f916-49f9-b963-165b54782c8d</tstamps>
+    </comp>
+    <comp ref="U17">
+      <value>ES8388 internal HP amp — ext amp only if needed TBD</value>
+      <libsource lib="PortalBlocks" part="HeadphoneAmp" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="06_audio"/>
+      <property name="Sheetfile" value="06_audio.kicad_sch"/>
+      <sheetpath names="/06_audio/" tstamps="/30ca39ca-e1ad-4894-a733-3fbd5d8e3d31/"/>
+      <tstamps>a596940e-72aa-48cf-a614-22860ace9aea</tstamps>
+    </comp>
+    <comp ref="U18">
+      <value>PAM8403DR speaker amp L [DONOR speaker spec]</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="MPN">PAM8403DR</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="SpeakerAmp_L" description=""/>
+      <property name="MPN" value="PAM8403DR"/>
+      <property name="Sheetname" value="06_audio"/>
+      <property name="Sheetfile" value="06_audio.kicad_sch"/>
+      <sheetpath names="/06_audio/" tstamps="/30ca39ca-e1ad-4894-a733-3fbd5d8e3d31/"/>
+      <tstamps>f71fe28f-c4d2-492f-9b96-72b756e42026</tstamps>
+    </comp>
+    <comp ref="U19">
+      <value>PAM8403DR speaker amp R [DONOR speaker spec]</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="MPN">PAM8403DR</field>
+      </fields>
+      <libsource lib="PortalBlocks" part="SpeakerAmp_R" description=""/>
+      <property name="MPN" value="PAM8403DR"/>
+      <property name="Sheetname" value="06_audio"/>
+      <property name="Sheetfile" value="06_audio.kicad_sch"/>
+      <sheetpath names="/06_audio/" tstamps="/30ca39ca-e1ad-4894-a733-3fbd5d8e3d31/"/>
+      <tstamps>0f099e46-80c0-4df1-bbd3-0701f785905a</tstamps>
+    </comp>
+    <comp ref="J9">
+      <value>Stock antenna ANT0-Top ZXX20B8 [DONOR feed/X/Y] — mechanical only</value>
+      <libsource lib="PortalBlocks" part="AntennaSocket0_DONOR" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="07_rf"/>
+      <property name="Sheetfile" value="07_rf.kicad_sch"/>
+      <sheetpath names="/07_rf/" tstamps="/7986f0cd-5297-48df-9687-7bb6d6aff9a5/"/>
+      <tstamps>ebe9c84b-f2b0-4eba-894c-3034f767d658</tstamps>
+    </comp>
+    <comp ref="J10">
+      <value>Stock antenna ANT1-Left ZXX20B8 [DONOR feed/X/Y] — mechanical only</value>
+      <libsource lib="PortalBlocks" part="AntennaSocket1_DONOR" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="07_rf"/>
+      <property name="Sheetfile" value="07_rf.kicad_sch"/>
+      <sheetpath names="/07_rf/" tstamps="/7986f0cd-5297-48df-9687-7bb6d6aff9a5/"/>
+      <tstamps>b67e3dcd-0b62-4a35-98fd-62732db656ef</tstamps>
+    </comp>
+    <comp ref="J11">
+      <value>Stock antenna ANT2-Right ZXX20B8 [DONOR feed/X/Y] — mechanical only</value>
+      <libsource lib="PortalBlocks" part="AntennaSocket2_DONOR" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="07_rf"/>
+      <property name="Sheetfile" value="07_rf.kicad_sch"/>
+      <sheetpath names="/07_rf/" tstamps="/7986f0cd-5297-48df-9687-7bb6d6aff9a5/"/>
+      <tstamps>396384c3-466b-45ac-996f-34a9c9cda160</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>Status LED LED_PWR</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <property name="ki_description" value="Light emitting diode"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>73f5a2d0-ba67-42c0-8b60-a3bb8e148ab8</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>Status LED LED_CHG</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <property name="ki_description" value="Light emitting diode"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>2c9e2c32-c873-408e-bec4-2fe5a16cdbc7</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>Status LED LED_STAT</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <property name="ki_description" value="Light emitting diode"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>c8633aad-2feb-4cdb-ac6d-0d5f3c2fcefa</tstamps>
+    </comp>
+    <comp ref="J12">
+      <value>Debug UART header</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>b6d9a1c8-f77d-4842-b07b-4c53b965d715</tstamps>
+    </comp>
+    <comp ref="R16">
+      <value>1k LED resistor</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>d8d957b3-9f46-433f-a065-1efa3b736db5</tstamps>
+    </comp>
+    <comp ref="R17">
+      <value>1k LED resistor</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>511e07e4-f60e-4550-b9a4-503f46090310</tstamps>
+    </comp>
+    <comp ref="R18">
+      <value>1k LED resistor</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>b315eadd-7523-44bd-ba62-2164ba0f0ed5</tstamps>
+    </comp>
+    <comp ref="R19">
+      <value>10k pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>5188876d-0c02-4e97-aad8-17ec9bb1c54b</tstamps>
+    </comp>
+    <comp ref="R20">
+      <value>10k pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>c7b7c9ae-926a-49b4-b0e9-c9c179c19008</tstamps>
+    </comp>
+    <comp ref="R21">
+      <value>10k pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>e8a70191-c13b-40f4-8950-227cbd3e341f</tstamps>
+    </comp>
+    <comp ref="SW1">
+      <value>PWR_KEY button input [DONOR mech]</value>
+      <libsource lib="PortalBlocks" part="Button_PWR_KEY" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>0900798b-3759-46ba-9730-e41b301212ba</tstamps>
+    </comp>
+    <comp ref="SW2">
+      <value>VOL_UP button input [DONOR mech]</value>
+      <libsource lib="PortalBlocks" part="Button_VOL_UP" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>d6385109-40d3-4cac-8144-c2dc9aed15bf</tstamps>
+    </comp>
+    <comp ref="SW3">
+      <value>VOL_DN button input [DONOR mech]</value>
+      <libsource lib="PortalBlocks" part="Button_VOL_DN" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>01aa4f7c-0d93-4033-8d23-3f0ad211847d</tstamps>
+    </comp>
+    <comp ref="TP1">
+      <value>TP VSYS</value>
+      <libsource lib="PortalBlocks" part="TestPoint_VSYS" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>48e3d742-2321-488a-8d4b-2e5a5a3ac223</tstamps>
+    </comp>
+    <comp ref="TP2">
+      <value>TP VBAT</value>
+      <libsource lib="PortalBlocks" part="TestPoint_VBAT" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>1d212456-59b5-49dd-9489-807739610d65</tstamps>
+    </comp>
+    <comp ref="TP3">
+      <value>TP VDD_3V3</value>
+      <libsource lib="PortalBlocks" part="TestPoint_VDD_3V3" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>cc5efaa7-ba68-40ea-bc14-815c36c20a44</tstamps>
+    </comp>
+    <comp ref="TP4">
+      <value>TP GND</value>
+      <libsource lib="PortalBlocks" part="TestPoint_GND" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>c3fb27e9-d60e-4643-9d1c-19e9ae4aad18</tstamps>
+    </comp>
+    <comp ref="TP5">
+      <value>TP UART_TX</value>
+      <libsource lib="PortalBlocks" part="TestPoint_UART_TX" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>e4819232-5526-467f-8aa1-0a5b654bdf5c</tstamps>
+    </comp>
+    <comp ref="TP6">
+      <value>TP I2C_SCL</value>
+      <libsource lib="PortalBlocks" part="TestPoint_I2C_SCL" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="08_io_misc"/>
+      <property name="Sheetfile" value="08_io_misc.kicad_sch"/>
+      <sheetpath names="/08_io_misc/" tstamps="/f8190abc-47b1-4efe-a3ae-1a818cb7888d/"/>
+      <tstamps>76aab41b-1b1c-4d8e-adcf-6fc48c459eb6</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="USB_C_Receptacle_USB2.0_16P">
+      <description>USB 2.0-only 16P Type-C Receptacle connector</description>
+      <docs>https://www.usb.org/sites/default/files/documents/usb_type-c.zip</docs>
+      <footprints>
+        <fp>USB*C*Receptacle*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C_Receptacle_USB2.0_16P</field>
+        <field name="Datasheet">https://www.usb.org/sites/default/files/documents/usb_type-c.zip</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="bidirectional"/>
+        <pin num="A6" name="D+" type="bidirectional"/>
+        <pin num="A7" name="D-" type="bidirectional"/>
+        <pin num="A8" name="SBU1" type="bidirectional"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="bidirectional"/>
+        <pin num="B6" name="D+" type="bidirectional"/>
+        <pin num="B7" name="D-" type="bidirectional"/>
+        <pin num="B8" name="SBU2" type="bidirectional"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="S1" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Audio" part="AudioJack3">
+      <description>Audio Jack, 3 Poles (Stereo / TRS)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Jack*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">AudioJack3</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="R" name="" type="passive"/>
+        <pin num="S" name="" type="passive"/>
+        <pin num="T" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x04">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x08">
+      <description>Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x08</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Memory_Flash" part="W25Q32JVSS">
+      <description>32Mb Serial Flash Memory, Standard/Dual/Quad SPI, SOIC-8</description>
+      <docs>http://www.winbond.com/resource-files/w25q32jv%20revg%2003272018%20plus.pdf</docs>
+      <footprints>
+        <fp>SOIC*5.23x5.23mm*P1.27mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">W25Q32JVSS</field>
+        <field name="Footprint">Package_SO:SOIC-8_5.23x5.23mm_P1.27mm</field>
+        <field name="Datasheet">http://www.winbond.com/resource-files/w25q32jv%20revg%2003272018%20plus.pdf</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~{CS}" type="input"/>
+        <pin num="2" name="DO(IO1)" type="bidirectional"/>
+        <pin num="3" name="IO2" type="bidirectional"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="DI(IO0)" type="bidirectional"/>
+        <pin num="6" name="CLK" type="input"/>
+        <pin num="7" name="IO3" type="bidirectional"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="ADC_8ch">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ADC_8ch</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="STICK_LX" type="passive"/>
+        <pin num="L2" name="STICK_LY" type="passive"/>
+        <pin num="L3" name="STICK_RX" type="passive"/>
+        <pin num="L4" name="STICK_RY" type="passive"/>
+        <pin num="L5" name="TRIG_L" type="passive"/>
+        <pin num="L6" name="TRIG_R" type="passive"/>
+        <pin num="L7" name="I2C_SCL" type="passive"/>
+        <pin num="L8" name="I2C_SDA" type="passive"/>
+        <pin num="L9" name="VDD_3V3" type="passive"/>
+        <pin num="L10" name="GND" type="passive"/>
+        <pin num="R1" name="ADC_ALERT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="AntennaSocket0_DONOR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AntennaSocket0_DONOR</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="SHIELD_GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="AntennaSocket1_DONOR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AntennaSocket1_DONOR</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="SHIELD_GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="AntennaSocket2_DONOR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AntennaSocket2_DONOR</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="SHIELD_GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="AudioCodec">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AudioCodec</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="I2S_BCLK" type="passive"/>
+        <pin num="L2" name="I2S_LRCK" type="passive"/>
+        <pin num="L3" name="I2S_DOUT" type="passive"/>
+        <pin num="L4" name="I2C_SCL" type="passive"/>
+        <pin num="L5" name="I2C_SDA" type="passive"/>
+        <pin num="L6" name="VDD_3V3" type="passive"/>
+        <pin num="L7" name="GND" type="passive"/>
+        <pin num="R1" name="HP_L" type="passive"/>
+        <pin num="R2" name="HP_R" type="passive"/>
+        <pin num="R3" name="SPK_L_P" type="passive"/>
+        <pin num="R4" name="SPK_L_N" type="passive"/>
+        <pin num="R5" name="SPK_R_P" type="passive"/>
+        <pin num="R6" name="SPK_R_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="BacklightBoost">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BacklightBoost</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VDD_5V" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+        <pin num="L3" name="BL_PWM" type="passive"/>
+        <pin num="L4" name="BL_EN" type="passive"/>
+        <pin num="R1" name="BL_LED_A" type="passive"/>
+        <pin num="R2" name="BL_LED_K" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="BatteryConn_DONOR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BatteryConn_DONOR</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VBAT" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+        <pin num="L3" name="BAT_NTC" type="passive"/>
+        <pin num="L4" name="BAT_ID" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="Boost_5V">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Boost_5V</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VSYS" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+        <pin num="L3" name="EN" type="passive"/>
+        <pin num="R1" name="VDD_5V" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="Buck_VDD_1V8">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Buck_VDD_1V8</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VSYS" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+        <pin num="L3" name="EN" type="passive"/>
+        <pin num="R1" name="VDD_1V8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="Buck_VDD_3V3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Buck_VDD_3V3</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VSYS" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+        <pin num="L3" name="EN" type="passive"/>
+        <pin num="R1" name="VDD_3V3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="Button_PWR_KEY">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Button_PWR_KEY</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="PWR_KEY" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="Button_VOL_DN">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Button_VOL_DN</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VOL_DN" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="Button_VOL_UP">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Button_VOL_UP</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VOL_UP" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="Charger_BQ25">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Charger_BQ25</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VBUS" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+        <pin num="L3" name="I2C_SCL" type="passive"/>
+        <pin num="L4" name="I2C_SDA" type="passive"/>
+        <pin num="L5" name="CHG_STAT" type="passive"/>
+        <pin num="R1" name="VSYS" type="passive"/>
+        <pin num="R2" name="VBAT" type="passive"/>
+        <pin num="R3" name="SYS_OK" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="ControlsFPC_DONOR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ControlsFPC_DONOR</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="CTRL_BTN_1" type="passive"/>
+        <pin num="L2" name="CTRL_BTN_2" type="passive"/>
+        <pin num="L3" name="CTRL_BTN_3" type="passive"/>
+        <pin num="L4" name="CTRL_BTN_4" type="passive"/>
+        <pin num="L5" name="CTRL_BTN_5" type="passive"/>
+        <pin num="L6" name="CTRL_BTN_6" type="passive"/>
+        <pin num="L7" name="CTRL_BTN_7" type="passive"/>
+        <pin num="L8" name="CTRL_BTN_8" type="passive"/>
+        <pin num="L9" name="CTRL_BTN_9" type="passive"/>
+        <pin num="L10" name="CTRL_BTN_10" type="passive"/>
+        <pin num="L11" name="CTRL_BTN_11" type="passive"/>
+        <pin num="L12" name="CTRL_BTN_12" type="passive"/>
+        <pin num="L13" name="CTRL_BTN_13" type="passive"/>
+        <pin num="L14" name="CTRL_BTN_14" type="passive"/>
+        <pin num="L15" name="CTRL_BTN_15" type="passive"/>
+        <pin num="L16" name="CTRL_BTN_16" type="passive"/>
+        <pin num="L17" name="STICK_LX" type="passive"/>
+        <pin num="L18" name="STICK_LY" type="passive"/>
+        <pin num="L19" name="STICK_RX" type="passive"/>
+        <pin num="L20" name="STICK_RY" type="passive"/>
+        <pin num="L21" name="TRIG_L" type="passive"/>
+        <pin num="L22" name="TRIG_R" type="passive"/>
+        <pin num="L23" name="RUMBLE_L_P" type="passive"/>
+        <pin num="L24" name="RUMBLE_L_N" type="passive"/>
+        <pin num="L25" name="RUMBLE_R_P" type="passive"/>
+        <pin num="L26" name="RUMBLE_R_N" type="passive"/>
+        <pin num="L27" name="VDD_3V3" type="passive"/>
+        <pin num="L28" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="DisplayFPC_DONOR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">DisplayFPC_DONOR</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="MIPI_DSI_CLK_P" type="passive"/>
+        <pin num="L2" name="MIPI_DSI_CLK_N" type="passive"/>
+        <pin num="L3" name="MIPI_DSI_D0_P" type="passive"/>
+        <pin num="L4" name="MIPI_DSI_D0_N" type="passive"/>
+        <pin num="L5" name="MIPI_DSI_D1_P" type="passive"/>
+        <pin num="L6" name="MIPI_DSI_D1_N" type="passive"/>
+        <pin num="L7" name="MIPI_DSI_D2_P" type="passive"/>
+        <pin num="L8" name="MIPI_DSI_D2_N" type="passive"/>
+        <pin num="L9" name="MIPI_DSI_D3_P" type="passive"/>
+        <pin num="L10" name="MIPI_DSI_D3_N" type="passive"/>
+        <pin num="L11" name="PANEL_VCC" type="passive"/>
+        <pin num="L12" name="GND" type="passive"/>
+        <pin num="L13" name="PANEL_RST" type="passive"/>
+        <pin num="L14" name="TOUCH_SCL" type="passive"/>
+        <pin num="L15" name="TOUCH_SDA" type="passive"/>
+        <pin num="L16" name="TOUCH_INT" type="passive"/>
+        <pin num="L17" name="TOUCH_RST" type="passive"/>
+        <pin num="L18" name="BL_LED_A" type="passive"/>
+        <pin num="L19" name="BL_LED_K" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="ESD_SD">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESD_SD</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="SD_CLK" type="passive"/>
+        <pin num="L2" name="SD_CMD" type="passive"/>
+        <pin num="L3" name="SD_D0" type="passive"/>
+        <pin num="L4" name="SD_D1" type="passive"/>
+        <pin num="L5" name="SD_D2" type="passive"/>
+        <pin num="L6" name="SD_D3" type="passive"/>
+        <pin num="L7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="ESD_USB">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESD_USB</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VBUS" type="passive"/>
+        <pin num="L2" name="USB_DP" type="passive"/>
+        <pin num="L3" name="USB_DM" type="passive"/>
+        <pin num="L4" name="GND" type="passive"/>
+        <pin num="R1" name="VBUS_P" type="passive"/>
+        <pin num="R2" name="USB_DP_P" type="passive"/>
+        <pin num="R3" name="USB_DM_P" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="FuelGauge_BQ27">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">FuelGauge_BQ27</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VBAT" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+        <pin num="L3" name="I2C_SCL" type="passive"/>
+        <pin num="L4" name="I2C_SDA" type="passive"/>
+        <pin num="L5" name="NTC" type="passive"/>
+        <pin num="R1" name="FG_ALERT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="GPIOExpander_16b">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">GPIOExpander_16b</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="CTRL_BTN_1" type="passive"/>
+        <pin num="L2" name="CTRL_BTN_2" type="passive"/>
+        <pin num="L3" name="CTRL_BTN_3" type="passive"/>
+        <pin num="L4" name="CTRL_BTN_4" type="passive"/>
+        <pin num="L5" name="CTRL_BTN_5" type="passive"/>
+        <pin num="L6" name="CTRL_BTN_6" type="passive"/>
+        <pin num="L7" name="CTRL_BTN_7" type="passive"/>
+        <pin num="L8" name="CTRL_BTN_8" type="passive"/>
+        <pin num="L9" name="CTRL_BTN_9" type="passive"/>
+        <pin num="L10" name="CTRL_BTN_10" type="passive"/>
+        <pin num="L11" name="CTRL_BTN_11" type="passive"/>
+        <pin num="L12" name="CTRL_BTN_12" type="passive"/>
+        <pin num="L13" name="CTRL_BTN_13" type="passive"/>
+        <pin num="L14" name="CTRL_BTN_14" type="passive"/>
+        <pin num="L15" name="CTRL_BTN_15" type="passive"/>
+        <pin num="L16" name="CTRL_BTN_16" type="passive"/>
+        <pin num="R1" name="I2C_SCL" type="passive"/>
+        <pin num="R2" name="I2C_SDA" type="passive"/>
+        <pin num="R3" name="GPIO_INT" type="passive"/>
+        <pin num="R4" name="VDD_3V3" type="passive"/>
+        <pin num="R5" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="HeadphoneAmp">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">HeadphoneAmp</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="HP_L" type="passive"/>
+        <pin num="L2" name="HP_R" type="passive"/>
+        <pin num="L3" name="VDD_3V3" type="passive"/>
+        <pin num="L4" name="GND" type="passive"/>
+        <pin num="R1" name="HP_L_OUT" type="passive"/>
+        <pin num="R2" name="HP_R_OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="MotorDriver_DRV8833">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MotorDriver_DRV8833</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="RUMBLE_L_PWM" type="passive"/>
+        <pin num="L2" name="RUMBLE_R_PWM" type="passive"/>
+        <pin num="L3" name="VDD_5V" type="passive"/>
+        <pin num="L4" name="GND" type="passive"/>
+        <pin num="R1" name="RUMBLE_L_P" type="passive"/>
+        <pin num="R2" name="RUMBLE_L_N" type="passive"/>
+        <pin num="R3" name="RUMBLE_R_P" type="passive"/>
+        <pin num="R4" name="RUMBLE_R_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="PD_Sink_Ctrl">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PD_Sink_Ctrl</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="CC1" type="passive"/>
+        <pin num="L2" name="CC2" type="passive"/>
+        <pin num="L3" name="VBUS" type="passive"/>
+        <pin num="L4" name="GND" type="passive"/>
+        <pin num="R1" name="PD_STAT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="PanelRail">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PanelRail</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VDD_3V3" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+        <pin num="R1" name="PANEL_VCC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="RK3576_Module">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">RK3576_Module</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VSYS_IN" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+        <pin num="L3" name="PWR_KEY" type="passive"/>
+        <pin num="L4" name="RESET_N" type="passive"/>
+        <pin num="L5" name="UART_TX" type="passive"/>
+        <pin num="L6" name="UART_RX" type="passive"/>
+        <pin num="L7" name="I2C_SCL" type="passive"/>
+        <pin num="L8" name="I2C_SDA" type="passive"/>
+        <pin num="L9" name="USB_DP_SOM" type="passive"/>
+        <pin num="L10" name="USB_DM_SOM" type="passive"/>
+        <pin num="R1" name="MIPI_DSI_CLK_P" type="passive"/>
+        <pin num="R2" name="MIPI_DSI_CLK_N" type="passive"/>
+        <pin num="R3" name="MIPI_DSI_D0_P" type="passive"/>
+        <pin num="R4" name="MIPI_DSI_D0_N" type="passive"/>
+        <pin num="R5" name="MIPI_DSI_D1_P" type="passive"/>
+        <pin num="R6" name="MIPI_DSI_D1_N" type="passive"/>
+        <pin num="R7" name="MIPI_DSI_D2_P" type="passive"/>
+        <pin num="R8" name="MIPI_DSI_D2_N" type="passive"/>
+        <pin num="R9" name="MIPI_DSI_D3_P" type="passive"/>
+        <pin num="R10" name="MIPI_DSI_D3_N" type="passive"/>
+        <pin num="R11" name="SD_CLK_SOM" type="passive"/>
+        <pin num="R12" name="SD_CMD_SOM" type="passive"/>
+        <pin num="R13" name="SD_D0_SOM" type="passive"/>
+        <pin num="R14" name="SD_D1_SOM" type="passive"/>
+        <pin num="R15" name="SD_D2_SOM" type="passive"/>
+        <pin num="R16" name="SD_D3_SOM" type="passive"/>
+        <pin num="R17" name="SD_CD" type="passive"/>
+        <pin num="R18" name="I2S_BCLK" type="passive"/>
+        <pin num="R19" name="I2S_LRCK" type="passive"/>
+        <pin num="R20" name="I2S_DOUT" type="passive"/>
+        <pin num="R21" name="BL_PWM" type="passive"/>
+        <pin num="R22" name="BL_EN" type="passive"/>
+        <pin num="R23" name="PANEL_RST" type="passive"/>
+        <pin num="R24" name="TOUCH_INT" type="passive"/>
+        <pin num="R25" name="TOUCH_RST" type="passive"/>
+        <pin num="R26" name="RUMBLE_L_PWM" type="passive"/>
+        <pin num="R27" name="RUMBLE_R_PWM" type="passive"/>
+        <pin num="R28" name="LED_PWR" type="passive"/>
+        <pin num="R29" name="LED_CHG" type="passive"/>
+        <pin num="R30" name="LED_STAT" type="passive"/>
+        <pin num="R31" name="CHG_STAT" type="passive"/>
+        <pin num="R32" name="FG_ALERT" type="passive"/>
+        <pin num="R33" name="ADC_ALERT" type="passive"/>
+        <pin num="R34" name="GPIO_INT" type="passive"/>
+        <pin num="R35" name="PD_STAT" type="passive"/>
+        <pin num="R36" name="BAT_ID" type="passive"/>
+        <pin num="R37" name="SPI_CLK" type="passive"/>
+        <pin num="R38" name="SPI_MOSI" type="passive"/>
+        <pin num="R39" name="SPI_MISO" type="passive"/>
+        <pin num="R40" name="SPI_CS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="SpeakerAmp_L">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SpeakerAmp_L</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="SPK_L_P" type="passive"/>
+        <pin num="L2" name="SPK_L_N" type="passive"/>
+        <pin num="L3" name="VDD_5V" type="passive"/>
+        <pin num="L4" name="GND" type="passive"/>
+        <pin num="R1" name="SPK_L_OUT_P" type="passive"/>
+        <pin num="R2" name="SPK_L_OUT_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="SpeakerAmp_R">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SpeakerAmp_R</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="SPK_R_P" type="passive"/>
+        <pin num="L2" name="SPK_R_N" type="passive"/>
+        <pin num="L3" name="VDD_5V" type="passive"/>
+        <pin num="L4" name="GND" type="passive"/>
+        <pin num="R1" name="SPK_R_OUT_P" type="passive"/>
+        <pin num="R2" name="SPK_R_OUT_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="Speaker_L">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Speaker_L</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="SPK_L_OUT_P" type="passive"/>
+        <pin num="L2" name="SPK_L_OUT_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="Speaker_R">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Speaker_R</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="SPK_R_OUT_P" type="passive"/>
+        <pin num="L2" name="SPK_R_OUT_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="TestPoint_GND">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TestPoint_GND</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="TestPoint_I2C_SCL">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TestPoint_I2C_SCL</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="I2C_SCL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="TestPoint_UART_TX">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TestPoint_UART_TX</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="UART_TX" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="TestPoint_VBAT">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TestPoint_VBAT</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VBAT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="TestPoint_VDD_3V3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TestPoint_VDD_3V3</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VDD_3V3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="TestPoint_VSYS">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TestPoint_VSYS</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="VSYS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="WP_Jumper">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">WP_Jumper</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="SPI_WP" type="passive"/>
+        <pin num="L2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PortalBlocks" part="microSD_Socket">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">microSD_Socket</field>
+      </fields>
+      <pins>
+        <pin num="L1" name="SD_D2" type="passive"/>
+        <pin num="L2" name="SD_D3" type="passive"/>
+        <pin num="L3" name="SD_CMD" type="passive"/>
+        <pin num="L4" name="VDD_3V3" type="passive"/>
+        <pin num="L5" name="SD_CLK" type="passive"/>
+        <pin num="L6" name="GND" type="passive"/>
+        <pin num="L7" name="SD_D0" type="passive"/>
+        <pin num="L8" name="SD_D1" type="passive"/>
+        <pin num="L9" name="SD_CD" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries/>
+  <nets>
+    <net code="1" name="ADC_ALERT">
+      <node ref="U13" pin="R1" pinfunction="ADC_ALERT" pintype="passive"/>
+      <node ref="U8" pin="R33" pinfunction="ADC_ALERT" pintype="passive"/>
+    </net>
+    <net code="2" name="BAT_ID">
+      <node ref="J2" pin="L4" pinfunction="BAT_ID" pintype="passive"/>
+      <node ref="U8" pin="R36" pinfunction="BAT_ID" pintype="passive"/>
+    </net>
+    <net code="3" name="BAT_NTC">
+      <node ref="J2" pin="L3" pinfunction="BAT_NTC" pintype="passive"/>
+      <node ref="U4" pin="L5" pinfunction="NTC" pintype="passive"/>
+    </net>
+    <net code="4" name="BL_EN">
+      <node ref="U10" pin="L4" pinfunction="BL_EN" pintype="passive"/>
+      <node ref="U8" pin="R22" pinfunction="BL_EN" pintype="passive"/>
+    </net>
+    <net code="5" name="BL_LED_A">
+      <node ref="J5" pin="L18" pinfunction="BL_LED_A" pintype="passive"/>
+      <node ref="U10" pin="R1" pinfunction="BL_LED_A" pintype="passive"/>
+    </net>
+    <net code="6" name="BL_LED_K">
+      <node ref="J5" pin="L19" pinfunction="BL_LED_K" pintype="passive"/>
+      <node ref="U10" pin="R2" pinfunction="BL_LED_K" pintype="passive"/>
+    </net>
+    <net code="7" name="BL_PWM">
+      <node ref="U10" pin="L3" pinfunction="BL_PWM" pintype="passive"/>
+      <node ref="U8" pin="R21" pinfunction="BL_PWM" pintype="passive"/>
+    </net>
+    <net code="8" name="CC1">
+      <node ref="J1" pin="A5" pinfunction="CC1" pintype="bidirectional"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U3" pin="L1" pinfunction="CC1" pintype="passive"/>
+    </net>
+    <net code="9" name="CC2">
+      <node ref="J1" pin="B5" pinfunction="CC2" pintype="bidirectional"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U3" pin="L2" pinfunction="CC2" pintype="passive"/>
+    </net>
+    <net code="10" name="CHG_STAT">
+      <node ref="U2" pin="L5" pinfunction="CHG_STAT" pintype="passive"/>
+      <node ref="U8" pin="R31" pinfunction="CHG_STAT" pintype="passive"/>
+    </net>
+    <net code="11" name="CTRL_BTN_1">
+      <node ref="J6" pin="L1" pinfunction="CTRL_BTN_1" pintype="passive"/>
+      <node ref="U12" pin="L1" pinfunction="CTRL_BTN_1" pintype="passive"/>
+    </net>
+    <net code="12" name="CTRL_BTN_2">
+      <node ref="J6" pin="L2" pinfunction="CTRL_BTN_2" pintype="passive"/>
+      <node ref="U12" pin="L2" pinfunction="CTRL_BTN_2" pintype="passive"/>
+    </net>
+    <net code="13" name="CTRL_BTN_3">
+      <node ref="J6" pin="L3" pinfunction="CTRL_BTN_3" pintype="passive"/>
+      <node ref="U12" pin="L3" pinfunction="CTRL_BTN_3" pintype="passive"/>
+    </net>
+    <net code="14" name="CTRL_BTN_4">
+      <node ref="J6" pin="L4" pinfunction="CTRL_BTN_4" pintype="passive"/>
+      <node ref="U12" pin="L4" pinfunction="CTRL_BTN_4" pintype="passive"/>
+    </net>
+    <net code="15" name="CTRL_BTN_5">
+      <node ref="J6" pin="L5" pinfunction="CTRL_BTN_5" pintype="passive"/>
+      <node ref="U12" pin="L5" pinfunction="CTRL_BTN_5" pintype="passive"/>
+    </net>
+    <net code="16" name="CTRL_BTN_6">
+      <node ref="J6" pin="L6" pinfunction="CTRL_BTN_6" pintype="passive"/>
+      <node ref="U12" pin="L6" pinfunction="CTRL_BTN_6" pintype="passive"/>
+    </net>
+    <net code="17" name="CTRL_BTN_7">
+      <node ref="J6" pin="L7" pinfunction="CTRL_BTN_7" pintype="passive"/>
+      <node ref="U12" pin="L7" pinfunction="CTRL_BTN_7" pintype="passive"/>
+    </net>
+    <net code="18" name="CTRL_BTN_8">
+      <node ref="J6" pin="L8" pinfunction="CTRL_BTN_8" pintype="passive"/>
+      <node ref="U12" pin="L8" pinfunction="CTRL_BTN_8" pintype="passive"/>
+    </net>
+    <net code="19" name="CTRL_BTN_9">
+      <node ref="J6" pin="L9" pinfunction="CTRL_BTN_9" pintype="passive"/>
+      <node ref="U12" pin="L9" pinfunction="CTRL_BTN_9" pintype="passive"/>
+    </net>
+    <net code="20" name="CTRL_BTN_10">
+      <node ref="J6" pin="L10" pinfunction="CTRL_BTN_10" pintype="passive"/>
+      <node ref="U12" pin="L10" pinfunction="CTRL_BTN_10" pintype="passive"/>
+    </net>
+    <net code="21" name="CTRL_BTN_11">
+      <node ref="J6" pin="L11" pinfunction="CTRL_BTN_11" pintype="passive"/>
+      <node ref="U12" pin="L11" pinfunction="CTRL_BTN_11" pintype="passive"/>
+    </net>
+    <net code="22" name="CTRL_BTN_12">
+      <node ref="J6" pin="L12" pinfunction="CTRL_BTN_12" pintype="passive"/>
+      <node ref="U12" pin="L12" pinfunction="CTRL_BTN_12" pintype="passive"/>
+    </net>
+    <net code="23" name="CTRL_BTN_13">
+      <node ref="J6" pin="L13" pinfunction="CTRL_BTN_13" pintype="passive"/>
+      <node ref="U12" pin="L13" pinfunction="CTRL_BTN_13" pintype="passive"/>
+    </net>
+    <net code="24" name="CTRL_BTN_14">
+      <node ref="J6" pin="L14" pinfunction="CTRL_BTN_14" pintype="passive"/>
+      <node ref="U12" pin="L14" pinfunction="CTRL_BTN_14" pintype="passive"/>
+    </net>
+    <net code="25" name="CTRL_BTN_15">
+      <node ref="J6" pin="L15" pinfunction="CTRL_BTN_15" pintype="passive"/>
+      <node ref="U12" pin="L15" pinfunction="CTRL_BTN_15" pintype="passive"/>
+    </net>
+    <net code="26" name="CTRL_BTN_16">
+      <node ref="J6" pin="L16" pinfunction="CTRL_BTN_16" pintype="passive"/>
+      <node ref="U12" pin="L16" pinfunction="CTRL_BTN_16" pintype="passive"/>
+    </net>
+    <net code="27" name="FG_ALERT">
+      <node ref="U4" pin="R1" pinfunction="FG_ALERT" pintype="passive"/>
+      <node ref="U8" pin="R32" pinfunction="FG_ALERT" pintype="passive"/>
+    </net>
+    <net code="28" name="GND">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="S1" pinfunction="SHIELD" pintype="passive"/>
+      <node ref="J10" pin="L1" pinfunction="SHIELD_GND" pintype="passive"/>
+      <node ref="J11" pin="L1" pinfunction="SHIELD_GND" pintype="passive"/>
+      <node ref="J12" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J2" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="J3" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J5" pin="L12" pinfunction="GND" pintype="passive"/>
+      <node ref="J6" pin="L28" pinfunction="GND" pintype="passive"/>
+      <node ref="J7" pin="L6" pinfunction="GND" pintype="passive"/>
+      <node ref="J8" pin="S" pintype="passive"/>
+      <node ref="J9" pin="L1" pinfunction="SHIELD_GND" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="SW2" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="SW3" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="TP4" pin="L1" pinfunction="GND" pintype="passive"/>
+      <node ref="U1" pin="L4" pinfunction="GND" pintype="passive"/>
+      <node ref="U10" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="U11" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="U12" pin="R5" pinfunction="GND" pintype="passive"/>
+      <node ref="U13" pin="L10" pinfunction="GND" pintype="passive"/>
+      <node ref="U14" pin="L4" pinfunction="GND" pintype="passive"/>
+      <node ref="U15" pin="L7" pinfunction="GND" pintype="passive"/>
+      <node ref="U16" pin="L7" pinfunction="GND" pintype="passive"/>
+      <node ref="U17" pin="L4" pinfunction="GND" pintype="passive"/>
+      <node ref="U18" pin="L4" pinfunction="GND" pintype="passive"/>
+      <node ref="U19" pin="L4" pinfunction="GND" pintype="passive"/>
+      <node ref="U2" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="U3" pin="L4" pinfunction="GND" pintype="passive"/>
+      <node ref="U4" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="U5" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="U6" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="U7" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="U8" pin="L2" pinfunction="GND" pintype="passive"/>
+      <node ref="U9" pin="4" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="29" name="GPIO_INT">
+      <node ref="U12" pin="R3" pinfunction="GPIO_INT" pintype="passive"/>
+      <node ref="U8" pin="R34" pinfunction="GPIO_INT" pintype="passive"/>
+    </net>
+    <net code="30" name="HP_L">
+      <node ref="U16" pin="R1" pinfunction="HP_L" pintype="passive"/>
+      <node ref="U17" pin="L1" pinfunction="HP_L" pintype="passive"/>
+    </net>
+    <net code="31" name="HP_L_OUT">
+      <node ref="J8" pin="T" pintype="passive"/>
+      <node ref="U17" pin="R1" pinfunction="HP_L_OUT" pintype="passive"/>
+    </net>
+    <net code="32" name="HP_R">
+      <node ref="U16" pin="R2" pinfunction="HP_R" pintype="passive"/>
+      <node ref="U17" pin="L2" pinfunction="HP_R" pintype="passive"/>
+    </net>
+    <net code="33" name="HP_R_OUT">
+      <node ref="J8" pin="R" pintype="passive"/>
+      <node ref="U17" pin="R2" pinfunction="HP_R_OUT" pintype="passive"/>
+    </net>
+    <net code="34" name="I2C_SCL">
+      <node ref="TP6" pin="L1" pinfunction="I2C_SCL" pintype="passive"/>
+      <node ref="U12" pin="R1" pinfunction="I2C_SCL" pintype="passive"/>
+      <node ref="U13" pin="L7" pinfunction="I2C_SCL" pintype="passive"/>
+      <node ref="U16" pin="L4" pinfunction="I2C_SCL" pintype="passive"/>
+      <node ref="U2" pin="L3" pinfunction="I2C_SCL" pintype="passive"/>
+      <node ref="U4" pin="L3" pinfunction="I2C_SCL" pintype="passive"/>
+      <node ref="U8" pin="L7" pinfunction="I2C_SCL" pintype="passive"/>
+    </net>
+    <net code="35" name="I2C_SDA">
+      <node ref="U12" pin="R2" pinfunction="I2C_SDA" pintype="passive"/>
+      <node ref="U13" pin="L8" pinfunction="I2C_SDA" pintype="passive"/>
+      <node ref="U16" pin="L5" pinfunction="I2C_SDA" pintype="passive"/>
+      <node ref="U2" pin="L4" pinfunction="I2C_SDA" pintype="passive"/>
+      <node ref="U4" pin="L4" pinfunction="I2C_SDA" pintype="passive"/>
+      <node ref="U8" pin="L8" pinfunction="I2C_SDA" pintype="passive"/>
+    </net>
+    <net code="36" name="I2S_BCLK">
+      <node ref="U16" pin="L1" pinfunction="I2S_BCLK" pintype="passive"/>
+      <node ref="U8" pin="R18" pinfunction="I2S_BCLK" pintype="passive"/>
+    </net>
+    <net code="37" name="I2S_DOUT">
+      <node ref="U16" pin="L3" pinfunction="I2S_DOUT" pintype="passive"/>
+      <node ref="U8" pin="R20" pinfunction="I2S_DOUT" pintype="passive"/>
+    </net>
+    <net code="38" name="I2S_LRCK">
+      <node ref="U16" pin="L2" pinfunction="I2S_LRCK" pintype="passive"/>
+      <node ref="U8" pin="R19" pinfunction="I2S_LRCK" pintype="passive"/>
+    </net>
+    <net code="39" name="LED_CHG">
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="U8" pin="R29" pinfunction="LED_CHG" pintype="passive"/>
+    </net>
+    <net code="40" name="LED_PWR">
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U8" pin="R28" pinfunction="LED_PWR" pintype="passive"/>
+    </net>
+    <net code="41" name="LED_STAT">
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="U8" pin="R30" pinfunction="LED_STAT" pintype="passive"/>
+    </net>
+    <net code="42" name="MIPI_DSI_CLK_N">
+      <node ref="J5" pin="L2" pinfunction="MIPI_DSI_CLK_N" pintype="passive"/>
+      <node ref="U8" pin="R2" pinfunction="MIPI_DSI_CLK_N" pintype="passive"/>
+    </net>
+    <net code="43" name="MIPI_DSI_CLK_P">
+      <node ref="J5" pin="L1" pinfunction="MIPI_DSI_CLK_P" pintype="passive"/>
+      <node ref="U8" pin="R1" pinfunction="MIPI_DSI_CLK_P" pintype="passive"/>
+    </net>
+    <net code="44" name="MIPI_DSI_D0_N">
+      <node ref="J5" pin="L4" pinfunction="MIPI_DSI_D0_N" pintype="passive"/>
+      <node ref="U8" pin="R4" pinfunction="MIPI_DSI_D0_N" pintype="passive"/>
+    </net>
+    <net code="45" name="MIPI_DSI_D0_P">
+      <node ref="J5" pin="L3" pinfunction="MIPI_DSI_D0_P" pintype="passive"/>
+      <node ref="U8" pin="R3" pinfunction="MIPI_DSI_D0_P" pintype="passive"/>
+    </net>
+    <net code="46" name="MIPI_DSI_D1_N">
+      <node ref="J5" pin="L6" pinfunction="MIPI_DSI_D1_N" pintype="passive"/>
+      <node ref="U8" pin="R6" pinfunction="MIPI_DSI_D1_N" pintype="passive"/>
+    </net>
+    <net code="47" name="MIPI_DSI_D1_P">
+      <node ref="J5" pin="L5" pinfunction="MIPI_DSI_D1_P" pintype="passive"/>
+      <node ref="U8" pin="R5" pinfunction="MIPI_DSI_D1_P" pintype="passive"/>
+    </net>
+    <net code="48" name="MIPI_DSI_D2_N">
+      <node ref="J5" pin="L8" pinfunction="MIPI_DSI_D2_N" pintype="passive"/>
+      <node ref="U8" pin="R8" pinfunction="MIPI_DSI_D2_N" pintype="passive"/>
+    </net>
+    <net code="49" name="MIPI_DSI_D2_P">
+      <node ref="J5" pin="L7" pinfunction="MIPI_DSI_D2_P" pintype="passive"/>
+      <node ref="U8" pin="R7" pinfunction="MIPI_DSI_D2_P" pintype="passive"/>
+    </net>
+    <net code="50" name="MIPI_DSI_D3_N">
+      <node ref="J5" pin="L10" pinfunction="MIPI_DSI_D3_N" pintype="passive"/>
+      <node ref="U8" pin="R10" pinfunction="MIPI_DSI_D3_N" pintype="passive"/>
+    </net>
+    <net code="51" name="MIPI_DSI_D3_P">
+      <node ref="J5" pin="L9" pinfunction="MIPI_DSI_D3_P" pintype="passive"/>
+      <node ref="U8" pin="R9" pinfunction="MIPI_DSI_D3_P" pintype="passive"/>
+    </net>
+    <net code="52" name="PANEL_RST">
+      <node ref="J5" pin="L13" pinfunction="PANEL_RST" pintype="passive"/>
+      <node ref="U8" pin="R23" pinfunction="PANEL_RST" pintype="passive"/>
+    </net>
+    <net code="53" name="PANEL_VCC">
+      <node ref="J5" pin="L11" pinfunction="PANEL_VCC" pintype="passive"/>
+      <node ref="U11" pin="R1" pinfunction="PANEL_VCC" pintype="passive"/>
+    </net>
+    <net code="54" name="PD_STAT">
+      <node ref="U3" pin="R1" pinfunction="PD_STAT" pintype="passive"/>
+      <node ref="U8" pin="R35" pinfunction="PD_STAT" pintype="passive"/>
+    </net>
+    <net code="55" name="PWR_KEY">
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="L1" pinfunction="PWR_KEY" pintype="passive"/>
+      <node ref="U8" pin="L3" pinfunction="PWR_KEY" pintype="passive"/>
+    </net>
+    <net code="56" name="RESET_N">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U8" pin="L4" pinfunction="RESET_N" pintype="passive"/>
+    </net>
+    <net code="57" name="RUMBLE_L_N">
+      <node ref="J6" pin="L24" pinfunction="RUMBLE_L_N" pintype="passive"/>
+      <node ref="U14" pin="R2" pinfunction="RUMBLE_L_N" pintype="passive"/>
+    </net>
+    <net code="58" name="RUMBLE_L_P">
+      <node ref="J6" pin="L23" pinfunction="RUMBLE_L_P" pintype="passive"/>
+      <node ref="U14" pin="R1" pinfunction="RUMBLE_L_P" pintype="passive"/>
+    </net>
+    <net code="59" name="RUMBLE_L_PWM">
+      <node ref="U14" pin="L1" pinfunction="RUMBLE_L_PWM" pintype="passive"/>
+      <node ref="U8" pin="R26" pinfunction="RUMBLE_L_PWM" pintype="passive"/>
+    </net>
+    <net code="60" name="RUMBLE_R_N">
+      <node ref="J6" pin="L26" pinfunction="RUMBLE_R_N" pintype="passive"/>
+      <node ref="U14" pin="R4" pinfunction="RUMBLE_R_N" pintype="passive"/>
+    </net>
+    <net code="61" name="RUMBLE_R_P">
+      <node ref="J6" pin="L25" pinfunction="RUMBLE_R_P" pintype="passive"/>
+      <node ref="U14" pin="R3" pinfunction="RUMBLE_R_P" pintype="passive"/>
+    </net>
+    <net code="62" name="RUMBLE_R_PWM">
+      <node ref="U14" pin="L2" pinfunction="RUMBLE_R_PWM" pintype="passive"/>
+      <node ref="U8" pin="R27" pinfunction="RUMBLE_R_PWM" pintype="passive"/>
+    </net>
+    <net code="63" name="SD_CD">
+      <node ref="J7" pin="L9" pinfunction="SD_CD" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="U8" pin="R17" pinfunction="SD_CD" pintype="passive"/>
+    </net>
+    <net code="64" name="SD_CLK">
+      <node ref="J7" pin="L5" pinfunction="SD_CLK" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U15" pin="L1" pinfunction="SD_CLK" pintype="passive"/>
+    </net>
+    <net code="65" name="SD_CLK_SOM">
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U8" pin="R11" pinfunction="SD_CLK_SOM" pintype="passive"/>
+    </net>
+    <net code="66" name="SD_CMD">
+      <node ref="J7" pin="L3" pinfunction="SD_CMD" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U15" pin="L2" pinfunction="SD_CMD" pintype="passive"/>
+    </net>
+    <net code="67" name="SD_CMD_SOM">
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="U8" pin="R12" pinfunction="SD_CMD_SOM" pintype="passive"/>
+    </net>
+    <net code="68" name="SD_D0">
+      <node ref="J7" pin="L7" pinfunction="SD_D0" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U15" pin="L3" pinfunction="SD_D0" pintype="passive"/>
+    </net>
+    <net code="69" name="SD_D0_SOM">
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="U8" pin="R13" pinfunction="SD_D0_SOM" pintype="passive"/>
+    </net>
+    <net code="70" name="SD_D1">
+      <node ref="J7" pin="L8" pinfunction="SD_D1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="U15" pin="L4" pinfunction="SD_D1" pintype="passive"/>
+    </net>
+    <net code="71" name="SD_D1_SOM">
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="U8" pin="R14" pinfunction="SD_D1_SOM" pintype="passive"/>
+    </net>
+    <net code="72" name="SD_D2">
+      <node ref="J7" pin="L1" pinfunction="SD_D2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U15" pin="L5" pinfunction="SD_D2" pintype="passive"/>
+    </net>
+    <net code="73" name="SD_D2_SOM">
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="U8" pin="R15" pinfunction="SD_D2_SOM" pintype="passive"/>
+    </net>
+    <net code="74" name="SD_D3">
+      <node ref="J7" pin="L2" pinfunction="SD_D3" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="U15" pin="L6" pinfunction="SD_D3" pintype="passive"/>
+    </net>
+    <net code="75" name="SD_D3_SOM">
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="U8" pin="R16" pinfunction="SD_D3_SOM" pintype="passive"/>
+    </net>
+    <net code="76" name="SPI_CLK">
+      <node ref="J4" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U8" pin="R37" pinfunction="SPI_CLK" pintype="passive"/>
+      <node ref="U9" pin="6" pinfunction="CLK" pintype="input"/>
+    </net>
+    <net code="77" name="SPI_CS">
+      <node ref="J4" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U8" pin="R40" pinfunction="SPI_CS" pintype="passive"/>
+      <node ref="U9" pin="1" pinfunction="~{CS}" pintype="input"/>
+    </net>
+    <net code="78" name="SPI_HOLD">
+      <node ref="J4" pin="8" pinfunction="Pin_8" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="U9" pin="7" pinfunction="IO3" pintype="bidirectional"/>
+    </net>
+    <net code="79" name="SPI_MISO">
+      <node ref="J4" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="U8" pin="R39" pinfunction="SPI_MISO" pintype="passive"/>
+      <node ref="U9" pin="2" pinfunction="DO(IO1)" pintype="bidirectional"/>
+    </net>
+    <net code="80" name="SPI_MOSI">
+      <node ref="J4" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U8" pin="R38" pinfunction="SPI_MOSI" pintype="passive"/>
+      <node ref="U9" pin="5" pinfunction="DI(IO0)" pintype="bidirectional"/>
+    </net>
+    <net code="81" name="SPI_WP">
+      <node ref="J3" pin="L1" pinfunction="SPI_WP" pintype="passive"/>
+      <node ref="J4" pin="7" pinfunction="Pin_7" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U9" pin="3" pinfunction="IO2" pintype="bidirectional"/>
+    </net>
+    <net code="82" name="SPK_L_N">
+      <node ref="U16" pin="R4" pinfunction="SPK_L_N" pintype="passive"/>
+      <node ref="U18" pin="L2" pinfunction="SPK_L_N" pintype="passive"/>
+    </net>
+    <net code="83" name="SPK_L_OUT_N">
+      <node ref="SP1" pin="L2" pinfunction="SPK_L_OUT_N" pintype="passive"/>
+      <node ref="U18" pin="R2" pinfunction="SPK_L_OUT_N" pintype="passive"/>
+    </net>
+    <net code="84" name="SPK_L_OUT_P">
+      <node ref="SP1" pin="L1" pinfunction="SPK_L_OUT_P" pintype="passive"/>
+      <node ref="U18" pin="R1" pinfunction="SPK_L_OUT_P" pintype="passive"/>
+    </net>
+    <net code="85" name="SPK_L_P">
+      <node ref="U16" pin="R3" pinfunction="SPK_L_P" pintype="passive"/>
+      <node ref="U18" pin="L1" pinfunction="SPK_L_P" pintype="passive"/>
+    </net>
+    <net code="86" name="SPK_R_N">
+      <node ref="U16" pin="R6" pinfunction="SPK_R_N" pintype="passive"/>
+      <node ref="U19" pin="L2" pinfunction="SPK_R_N" pintype="passive"/>
+    </net>
+    <net code="87" name="SPK_R_OUT_N">
+      <node ref="SP2" pin="L2" pinfunction="SPK_R_OUT_N" pintype="passive"/>
+      <node ref="U19" pin="R2" pinfunction="SPK_R_OUT_N" pintype="passive"/>
+    </net>
+    <net code="88" name="SPK_R_OUT_P">
+      <node ref="SP2" pin="L1" pinfunction="SPK_R_OUT_P" pintype="passive"/>
+      <node ref="U19" pin="R1" pinfunction="SPK_R_OUT_P" pintype="passive"/>
+    </net>
+    <net code="89" name="SPK_R_P">
+      <node ref="U16" pin="R5" pinfunction="SPK_R_P" pintype="passive"/>
+      <node ref="U19" pin="L1" pinfunction="SPK_R_P" pintype="passive"/>
+    </net>
+    <net code="90" name="STICK_LX">
+      <node ref="J6" pin="L17" pinfunction="STICK_LX" pintype="passive"/>
+      <node ref="U13" pin="L1" pinfunction="STICK_LX" pintype="passive"/>
+    </net>
+    <net code="91" name="STICK_LY">
+      <node ref="J6" pin="L18" pinfunction="STICK_LY" pintype="passive"/>
+      <node ref="U13" pin="L2" pinfunction="STICK_LY" pintype="passive"/>
+    </net>
+    <net code="92" name="STICK_RX">
+      <node ref="J6" pin="L19" pinfunction="STICK_RX" pintype="passive"/>
+      <node ref="U13" pin="L3" pinfunction="STICK_RX" pintype="passive"/>
+    </net>
+    <net code="93" name="STICK_RY">
+      <node ref="J6" pin="L20" pinfunction="STICK_RY" pintype="passive"/>
+      <node ref="U13" pin="L4" pinfunction="STICK_RY" pintype="passive"/>
+    </net>
+    <net code="94" name="SYS_OK">
+      <node ref="U2" pin="R3" pinfunction="SYS_OK" pintype="passive"/>
+      <node ref="U5" pin="L3" pinfunction="EN" pintype="passive"/>
+      <node ref="U6" pin="L3" pinfunction="EN" pintype="passive"/>
+      <node ref="U7" pin="L3" pinfunction="EN" pintype="passive"/>
+    </net>
+    <net code="95" name="TOUCH_INT">
+      <node ref="J5" pin="L16" pinfunction="TOUCH_INT" pintype="passive"/>
+      <node ref="U8" pin="R24" pinfunction="TOUCH_INT" pintype="passive"/>
+    </net>
+    <net code="96" name="TOUCH_RST">
+      <node ref="J5" pin="L17" pinfunction="TOUCH_RST" pintype="passive"/>
+      <node ref="U8" pin="R25" pinfunction="TOUCH_RST" pintype="passive"/>
+    </net>
+    <net code="97" name="TOUCH_SCL">
+      <node ref="J5" pin="L14" pinfunction="TOUCH_SCL" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+    </net>
+    <net code="98" name="TOUCH_SDA">
+      <node ref="J5" pin="L15" pinfunction="TOUCH_SDA" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+    </net>
+    <net code="99" name="TRIG_L">
+      <node ref="J6" pin="L21" pinfunction="TRIG_L" pintype="passive"/>
+      <node ref="U13" pin="L5" pinfunction="TRIG_L" pintype="passive"/>
+    </net>
+    <net code="100" name="TRIG_R">
+      <node ref="J6" pin="L22" pinfunction="TRIG_R" pintype="passive"/>
+      <node ref="U13" pin="L6" pinfunction="TRIG_R" pintype="passive"/>
+    </net>
+    <net code="101" name="UART_RX">
+      <node ref="J12" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U8" pin="L6" pinfunction="UART_RX" pintype="passive"/>
+    </net>
+    <net code="102" name="UART_TX">
+      <node ref="J12" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="TP5" pin="L1" pinfunction="UART_TX" pintype="passive"/>
+      <node ref="U8" pin="L5" pinfunction="UART_TX" pintype="passive"/>
+    </net>
+    <net code="103" name="USB_DM">
+      <node ref="J1" pin="A7" pinfunction="D-" pintype="bidirectional"/>
+      <node ref="J1" pin="B7" pinfunction="D-" pintype="bidirectional"/>
+      <node ref="U1" pin="L3" pinfunction="USB_DM" pintype="passive"/>
+    </net>
+    <net code="104" name="USB_DM_SOM">
+      <node ref="U1" pin="R3" pinfunction="USB_DM_P" pintype="passive"/>
+      <node ref="U8" pin="L10" pinfunction="USB_DM_SOM" pintype="passive"/>
+    </net>
+    <net code="105" name="USB_DP">
+      <node ref="J1" pin="A6" pinfunction="D+" pintype="bidirectional"/>
+      <node ref="J1" pin="B6" pinfunction="D+" pintype="bidirectional"/>
+      <node ref="U1" pin="L2" pinfunction="USB_DP" pintype="passive"/>
+    </net>
+    <net code="106" name="USB_DP_SOM">
+      <node ref="U1" pin="R2" pinfunction="USB_DP_P" pintype="passive"/>
+      <node ref="U8" pin="L9" pinfunction="USB_DP_SOM" pintype="passive"/>
+    </net>
+    <net code="107" name="USB_SBU1">
+      <node ref="J1" pin="A8" pinfunction="SBU1" pintype="bidirectional"/>
+    </net>
+    <net code="108" name="USB_SBU2">
+      <node ref="J1" pin="B8" pinfunction="SBU2" pintype="bidirectional"/>
+    </net>
+    <net code="109" name="VBAT">
+      <node ref="J2" pin="L1" pinfunction="VBAT" pintype="passive"/>
+      <node ref="TP2" pin="L1" pinfunction="VBAT" pintype="passive"/>
+      <node ref="U2" pin="R2" pinfunction="VBAT" pintype="passive"/>
+      <node ref="U4" pin="L1" pinfunction="VBAT" pintype="passive"/>
+    </net>
+    <net code="110" name="VBUS">
+      <node ref="J1" pin="A4" pinfunction="VBUS" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS" pintype="passive"/>
+      <node ref="U1" pin="L1" pinfunction="VBUS" pintype="passive"/>
+      <node ref="U1" pin="R1" pinfunction="VBUS_P" pintype="passive"/>
+      <node ref="U2" pin="L1" pinfunction="VBUS" pintype="passive"/>
+      <node ref="U3" pin="L3" pinfunction="VBUS" pintype="passive"/>
+    </net>
+    <net code="111" name="VDD_1V8">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="U7" pin="R1" pinfunction="VDD_1V8" pintype="passive"/>
+    </net>
+    <net code="112" name="VDD_3V3">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="J12" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J6" pin="L27" pinfunction="VDD_3V3" pintype="passive"/>
+      <node ref="J7" pin="L4" pinfunction="VDD_3V3" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="L1" pinfunction="VDD_3V3" pintype="passive"/>
+      <node ref="U11" pin="L1" pinfunction="VDD_3V3" pintype="passive"/>
+      <node ref="U12" pin="R4" pinfunction="VDD_3V3" pintype="passive"/>
+      <node ref="U13" pin="L9" pinfunction="VDD_3V3" pintype="passive"/>
+      <node ref="U16" pin="L6" pinfunction="VDD_3V3" pintype="passive"/>
+      <node ref="U17" pin="L3" pinfunction="VDD_3V3" pintype="passive"/>
+      <node ref="U6" pin="R1" pinfunction="VDD_3V3" pintype="passive"/>
+      <node ref="U9" pin="8" pinfunction="VCC" pintype="power_in"/>
+    </net>
+    <net code="113" name="VDD_5V">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="U10" pin="L1" pinfunction="VDD_5V" pintype="passive"/>
+      <node ref="U14" pin="L3" pinfunction="VDD_5V" pintype="passive"/>
+      <node ref="U18" pin="L3" pinfunction="VDD_5V" pintype="passive"/>
+      <node ref="U19" pin="L3" pinfunction="VDD_5V" pintype="passive"/>
+      <node ref="U5" pin="R1" pinfunction="VDD_5V" pintype="passive"/>
+    </net>
+    <net code="114" name="VOL_DN">
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="SW3" pin="L1" pinfunction="VOL_DN" pintype="passive"/>
+    </net>
+    <net code="115" name="VOL_UP">
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="L1" pinfunction="VOL_UP" pintype="passive"/>
+    </net>
+    <net code="116" name="VSYS">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="L1" pinfunction="VSYS" pintype="passive"/>
+      <node ref="U2" pin="R1" pinfunction="VSYS" pintype="passive"/>
+      <node ref="U5" pin="L1" pinfunction="VSYS" pintype="passive"/>
+      <node ref="U6" pin="L1" pinfunction="VSYS" pintype="passive"/>
+      <node ref="U7" pin="L1" pinfunction="VSYS" pintype="passive"/>
+      <node ref="U8" pin="L1" pinfunction="VSYS_IN" pintype="passive"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,603 @@
+(kicad_sch
+  (version 20230121)
+  (generator portal_gen)
+  (uuid 7986f0cd-5297-48df-9687-7bb6d6aff9a5)
+  (paper "A3")
+  (title_block
+    (title "07_rf — stock antennas intact, Wi-Fi 6")
+    (company "PS Portal Custom Mainboard — Jose Juan Paulino")
+    (comment 1 "Pre-donor starter schematic. [DONOR] = measure from physical unit, do not invent.")
+    (comment 2 "All parts ordered via PCBWay BOM turnkey. RK3576 module: 8GB RAM, 64-128GB eMMC.")
+  )
+  (lib_symbols
+    (symbol
+      "PortalBlocks:AntennaSocket0_DONOR"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "AntennaSocket0_DONOR"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "AntennaSocket0_DONOR_1_1"
+        (rectangle
+          (start -15.24 5.08)
+          (end 15.24 -5.08)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 0.00 0)
+          (length 2.54)
+          (name
+            "SHIELD_GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:AntennaSocket1_DONOR"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "AntennaSocket1_DONOR"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "AntennaSocket1_DONOR_1_1"
+        (rectangle
+          (start -15.24 5.08)
+          (end 15.24 -5.08)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 0.00 0)
+          (length 2.54)
+          (name
+            "SHIELD_GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol
+      "PortalBlocks:AntennaSocket2_DONOR"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (at 0 7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "AntennaSocket2_DONOR"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0.00 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol
+        "AntennaSocket2_DONOR_1_1"
+        (rectangle
+          (start -15.24 5.08)
+          (end 15.24 -5.08)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -17.78 0.00 0)
+          (length 2.54)
+          (name
+            "SHIELD_GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "L1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+  )
+  (text
+    "07 RF — Wi-Fi 6/BT on module. Stock antennas INTACT, unmodified; carrier designed around them.\nReview fix #7: RF path is module U.FL pigtails -> stock antenna cables DIRECTLY.\nNo RF nets on the carrier and none across the B2B connector (lossy/wrong). This sheet is\nmechanical/keep-out planning only; socket blocks below carry no RF net (shield/ground only)."
+    (at 20.00 15.00 0)
+    (effects
+      (font
+        (size 1.78 1.78)
+      )
+      (justify left top)
+    )
+    (uuid 6cc9a079-8c94-4259-a50f-1ae95d75fe68)
+  )
+  (symbol
+    (lib_id "PortalBlocks:AntennaSocket0_DONOR")
+    (at 90.00 55.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid ebe9c84b-f2b0-4eba-894c-3034f767d658)
+    (property
+      "Reference"
+      "J9"
+      (at 92.54 51.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "Stock antenna ANT0-Top ZXX20B8 [DONOR feed/X/Y] — mechanical only"
+      (at 92.54 55.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 90.00 55.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 90.00 55.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 90.00 55.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid 4ae4147d-775d-46a6-8a73-8a883a2aef7b)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7986f0cd-5297-48df-9687-7bb6d6aff9a5"
+          (reference "J9")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 72.22 55.00)
+      (xy 68.41 55.00)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b3691d8e-954a-4620-986b-fb85fc1b8a3c)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 68.41 55.00 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 91eaee45-cf69-4dc7-9982-fa9db6dfe972)
+  )
+  (symbol
+    (lib_id "PortalBlocks:AntennaSocket1_DONOR")
+    (at 90.00 105.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid b67e3dcd-0b62-4a35-98fd-62732db656ef)
+    (property
+      "Reference"
+      "J10"
+      (at 92.54 101.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "Stock antenna ANT1-Left ZXX20B8 [DONOR feed/X/Y] — mechanical only"
+      (at 92.54 105.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 90.00 105.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 90.00 105.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 90.00 105.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid c1c9e888-b705-48d5-8697-9652839ea053)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7986f0cd-5297-48df-9687-7bb6d6aff9a5"
+          (reference "J10")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 72.22 105.00)
+      (xy 68.41 105.00)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ef3d3b3a-4321-458b-b795-7c5d42b18d4e)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 68.41 105.00 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid 4263cd63-982e-4670-8112-873f1d31b1e1)
+  )
+  (symbol
+    (lib_id "PortalBlocks:AntennaSocket2_DONOR")
+    (at 90.00 155.00 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 396384c3-466b-45ac-996f-34a9c9cda160)
+    (property
+      "Reference"
+      "J11"
+      (at 92.54 151.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Value"
+      "Stock antenna ANT2-Right ZXX20B8 [DONOR feed/X/Y] — mechanical only"
+      (at 92.54 155.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 90.00 155.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 90.00 155.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property
+      "MPN"
+      ""
+      (at 90.00 155.00 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin
+      "L1"
+      (uuid 6db87913-b053-42b1-95b1-3a8c1e1c4d1a)
+    )
+    (instances
+      (project
+        "portal-carrier"
+        (path
+          "/3de3d795-f615-4155-8621-178fa44af9a8/7986f0cd-5297-48df-9687-7bb6d6aff9a5"
+          (reference "J11")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 72.22 155.00)
+      (xy 68.41 155.00)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 8945a275-ff3e-4632-bbba-7e54bb772f04)
+  )
+  (global_label
+    "GND"
+    (shape bidirectional)
+    (at 68.41 155.00 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid a12d8a40-825b-42ed-b48b-149cba82b4f5)
+  )
+  (text
+    "THREE stock antennas photo-confirmed 2026-12-16: ANT0-Top, ANT1-Left, ANT2-Right (ZXX20B8).\nDo NOT assume all 3 are Wi-Fi feeds — assignment (Wi-Fi/BT/diversity/other) is [DONOR].\nModule U.FL/I-PEX -> stock antenna feeds directly, if variant/count match\n(confirm on donor + module docs: feed type, count, cable lengths, element mounts).\nSpring/pressure contact pads everywhere (Jose, 2026-12-16): carrier must replicate\ncontact pads/fingers at exact X/Y — contact map is a blocking donor capture.\nCarrier keeps only: socket/keep-out planning (no pour/shields/battery/spreader\nin antenna zones), stock element positions/mounts unchanged.\nFallbacks if U.FL variant/count mismatch: matching pigtail/socket arrangement\n(still no RF across B2B), carrier Wi-Fi 6 module (SDIO/PCIe, would need its own\n50-ohm RF design then), or Wi-Fi 6-rated flex antennas in stock spots.\nKeep antenna zones away from MIPI/USB high-speed lines and switching nodes."
+    (at 190.00 60.00 0)
+    (effects
+      (font
+        (size 1.78 1.78)
+      )
+      (justify left top)
+    )
+    (uuid b19c888b-32e5-4296-bcf8-c0989ae886ff)
+  )
+  (sheet_instances
+    (path
+      "/"
+      (page "1")
+    )
+  )
+)
