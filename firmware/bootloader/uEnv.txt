@@ -1,0 +1,19 @@
+# PS Portal Recovery — U-Boot environment defaults
+# Sourced early by U-Boot (or baked into the compiled-in env). Tunables the
+# recovery menu reads. Keep bl_version in sync with VERSION (bump_version.sh
+# does this for you).
+
+bl_version=0.1.0
+
+# Menu auto-boot delay in seconds. -1 = always wait for a keypress.
+bootmenu_delay=10
+
+# Active A/B slot: a or b. Toggled by the "Switch A/B slot" menu entry.
+ab_slot=a
+
+# Block devices ([BOARD TBD] — confirm numbering after board bring-up).
+emmc_dev=0
+sd_dev=1
+
+# Scratch load address for scripts/images.
+scriptaddr=0x00500000

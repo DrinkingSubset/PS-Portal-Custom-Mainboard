@@ -9,3 +9,7 @@ fp-info-cache
 ~*.lck
 _autosave-*
 *.zip
+
+# bootloader build artifacts
+firmware/bootloader/boot.scr
+*.bak
