@@ -1,19 +1,41 @@
-# PS Portal Recovery — U-Boot environment defaults
-# Sourced early by U-Boot (or baked into the compiled-in env). Tunables the
-# recovery menu reads. Keep bl_version in sync with VERSION (bump_version.sh
-# does this for you).
+# PS Portal Recovery — DEFAULT ENVIRONMENT (canonical list)
+#
+# IMPORTANT: U-Boot does NOT auto-load this file. SPI NOR has no filesystem to
+# scan, so these values are the DEFAULT ENV that must be **compiled into the
+# board** (CONFIG_EXTRA_ENV_SETTINGS in the board header / defconfig). This file
+# is the human-readable source of truth for those defaults; keep them in sync.
+#
+# Optional runtime override: a board build MAY `load` + `env import` an override
+# from a FAT partition on eMMC/microSD if one is present — but that is an
+# explicit, opt-in step the board must implement, not automatic.
 
-bl_version=0.1.0
+bl_version=0.1.1
 
-# Menu auto-boot delay in seconds. -1 = always wait for a keypress.
-bootmenu_delay=10
+# Menu is only shown on request (hold-R1 / force_menu). When shown, -1 = wait
+# for input (no autoboot). The silent default boot path does not use this.
+bootmenu_delay=-1
 
-# Active A/B slot: a or b. Toggled by the "Switch A/B slot" menu entry.
+# Active A/B slot: a or b. Reconcile with Android's misc/BCB via ab_select —
+# a plain env toggle can desync from what Android expects.
 ab_slot=a
+
+# One-shot: set to 1 (by a failed boot or an OS "reboot to recovery") to force
+# the menu on the next boot. check_recovery clears it after use.
+force_menu=
+
+# Recovery key GPIO (hold-R1) and active level — [BOARD TBD].
+recovery_gpio=0
 
 # Block devices ([BOARD TBD] — confirm numbering after board bring-up).
 emmc_dev=0
 sd_dev=1
 
-# Scratch load address for scripts/images.
+# Scratch load address.
 scriptaddr=0x00500000
+
+# ---- env persistence caveat (WP jumper) -------------------------------------
+# saveenv (used by the A/B toggle) only persists if the env is NOT in a
+# write-protected region. If the env lives in the same SPI NOR the WP jumper
+# protects, saveenv fails while WP is engaged. Options: put the env in a
+# non-WP region (e.g. eMMC), or accept a read-only env (ab_slot won't persist)
+# when WP is on. Decide at board config. See defconfig-notes.md.
