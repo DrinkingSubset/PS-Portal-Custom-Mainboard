@@ -1,4 +1,4 @@
-# PS Portal Custom Mainboard
+# PS Portal Custom PCB
 
 ![status](https://img.shields.io/badge/status-early%20design-orange)
 ![hardware license](https://img.shields.io/badge/hardware-CERN--OHL--S--2.0-blue)
