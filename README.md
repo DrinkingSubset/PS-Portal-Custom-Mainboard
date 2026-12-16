@@ -1,11 +1,90 @@
-# PS Portal Carrier — KiCad Schematic (starter, pre-donor)
+# PS Portal Custom Mainboard
+
+![status](https://img.shields.io/badge/status-early%20design-orange)
+![hardware license](https://img.shields.io/badge/hardware-CERN--OHL--S--2.0-blue)
+![SoC](https://img.shields.io/badge/SoC-RK3576-informational)
+
+An open-hardware replacement mainboard that turns a **PlayStation Portal** into a
+**standalone PSP-class emulation handheld** — reusing its screen, controls,
+battery, antennas, and shell. The only part replaced is the locked Snapdragon
+mainboard, swapped for a custom carrier board built around a **Rockchip RK3576**
+system-on-module running an open OS.
+
+> ⚠️ **Status: early design / research phase.** No working board exists yet. This
+> repo is the design, reverse-engineering, and documentation effort. The board
+> outline and all Portal-specific connector pinouts are unmeasured placeholders
+> (`[DONOR]`) until a physical unit is captured. **Don't fab this yet.**
+
+## Why
+
+The Portal is great hardware — an 8" 1080p screen and full DualSense-style
+controls — welded shut by Sony to do one thing (PS5 Remote Play). Off-the-shelf
+emulation handhelds exist, but none of them *is* a Portal. So instead of fighting
+the locked firmware, this project replaces the computer inside the body you
+already like.
+
+## What it does
+
+- Drop-in custom mainboard shaped to the stock Portal board, mating the original
+  display, controls, battery, and antenna connectors.
+- **RK3576** SoM (8 GB RAM, eMMC on module) — ample for PSP and below, low enough
+  power to stay **passively cooled** (fanless, like the PSP/Vita).
+- Open **U-Boot "BIOS"** with a boot-picker to load **Android or Linux**.
+- **PPSSPP** + an **XMB-style launcher** as the default experience.
+- User-accessible **microSD** cutout for an expandable game library.
+
+## Scope
+
+- **In scope:** PSP (PPSSPP) and earlier systems (PS1, N64, DS, Dreamcast, arcade…).
+- **Out of scope:** PS Vita, GameCube/Wii, PS2 — these need a stronger GPU than the
+  target chip and aren't goals here.
+
+## Reused vs. replaced
+
+| Reused (stays intact) | Replaced |
+|---|---|
+| Shell / chassis | Mainboard (Snapdragon → RK3576 SoM) |
+| 8" MIPI-DSI display | Bootloader / OS (locked → open) |
+| Controls, rumble | — |
+| Battery, antennas, USB-C/audio | — |
+
+## Roadmap
+
+- [x] Firmware decryption path (DWCP PUP, public keys)
+- [x] Architecture, power, and I/O design brief
+- [x] Starter schematic (9 sheets) + placeholder placement for 3D viewing
+- [ ] **Donor capture** — scan the physical board; map exact outline, connector
+      pinouts, display MIPI init, battery/antenna details (gated here)
+- [ ] Bench bring-up of the stock panel + controls on an RK3576 dev board
+- [ ] Real MPNs + footprints → ERC → PCB layout → Gerber/BOM/CPL for PCBWay
+- [ ] U-Boot board port + multiboot + emulation frontend
+
+## Licensing
+
+This repo mixes hardware, firmware, and docs under different licenses — see
+[`LICENSING.md`](LICENSING.md). In short: hardware is **CERN-OHL-S-2.0**,
+firmware is **GPL-2.0-only**, standalone scripts are **MIT**, docs are
+**CC-BY-4.0**. Full texts in [`LICENSES/`](LICENSES/).
+
+## Disclaimer
+
+Independent homebrew hardware project for devices you own. **Not affiliated with,
+endorsed by, or associated with Sony Interactive Entertainment.** "PlayStation",
+"Portal", "PSP", and related marks belong to their respective owners. No
+copyrighted games or firmware are distributed here — bring your own legally
+dumped content. Hardware modification carries risk (including bricking or
+damage); proceed at your own risk.
+
+---
+
+## Developer & build notes — KiCad schematic (starter, pre-donor)
 
 Started 2026-12-16 for Jose Juan Paulino. **Board outline/shape and all
 Portal-specific connector specs/pinouts are [DONOR] — measure from the
 physical unit, do not invent.** All parts are ordered via PCBWay BOM
 turnkey; Jose buys no components individually.
 
-## Toolchain
+### Toolchain
 - KiCad **7.0.11** installed on the VM via apt (Ubuntu 24.04 noble universe,
   `kicad` + `kicad-libraries`, `--no-install-recommends`). Note: apt mirrors
   azure/cogent hung; sources switched to archive.ubuntu.com.
@@ -14,7 +93,7 @@ turnkey; Jose buys no components individually.
   KiCad 7 s-expressions and open in KiCad 7/8/9.
 - Open `portal-carrier.kicad_pro` in KiCad.
 
-## Sheets (root + 8 hierarchical)
+### Sheets (root + 8 hierarchical)
 | Sheet | Contents |
 |---|---|
 | `portal-carrier.kicad_sch` | Root: project notes + 8 sheet blocks |
@@ -30,7 +109,7 @@ turnkey; Jose buys no components individually.
 Cross-sheet nets use global labels with skeleton net names (VBUS, VSYS, VBAT,
 VDD_5V/3V3/1V8, MIPI_DSI_*, SD_*, I2S_*, CTRL_BTN_1..16, GPIO_INT, PD_STAT, UART_*, …).
 
-## Real vs placeholder
+### Real vs placeholder
 - **Real KiCad symbols:** USB-C receptacle, SPI NOR (W25Q32JVSS), resistors,
   capacitors, LEDs, pin headers, audio jack.
 - **Custom block symbols (PortalBlocks):** everything with TBD MPN or [DONOR]
@@ -40,7 +119,7 @@ VDD_5V/3V3/1V8, MIPI_DSI_*, SD_*, I2S_*, CTRL_BTN_1..16, GPIO_INT, PD_STAT, UART
 - Starter values (5.1k CC, 4.7k I2C, 10k pull-ups, 1k LED, 22Ω SD series,
   100nF+10uF decoupling) are typical starting points — verify vs datasheets.
 
-## Validation (2026-12-16)
+### Validation (2026-12-16)
 - `kicad-cli sch export pdf` — OK, no warnings (9 pages: root + 8 sheets)
   → `portal-carrier-schematic.pdf`
 - `kicad-cli sch export netlist` — OK → `portal-carrier.net`
@@ -51,7 +130,7 @@ VDD_5V/3V3/1V8, MIPI_DSI_*, SD_*, I2S_*, CTRL_BTN_1..16, GPIO_INT, PD_STAT, UART
   so ERC was not run headless; run ERC in the KiCad GUI. Expect warnings for
   placeholder block pins / power-pin types until real MPNs are captured.
 
-## Review-fix changelog (2026-12-16, SCHEMATIC-REVIEW-2026-12-16.md)
+### Review-fix changelog (2026-12-16, SCHEMATIC-REVIEW-2026-12-16.md)
 Applied fixes 1, 2, 3, 4, 7 + notes for 6, 8 (item 5 already decided:
 RK3576 locked, Vita3K dropped 2026-12-15 — chip unchanged).
 1. **01_power:** VDD_5V regulator → **BOOST converter** block (1S VSYS
@@ -79,7 +158,7 @@ Validation after fixes: PDF export OK (9 pages), netlist OK
 (116 nets, 79 components; single-node nets only USB_SBU1/SBU2, expected),
 BOM re-exported (bom.xml + bom.csv).
 
-## Photo update (2026-12-16, Jose's teardown screenshots)
+### Photo update (2026-12-16, Jose's teardown screenshots)
 - Battery is a **high-voltage 1S cell**: Sony SNYGGV3, typ 4370 mAh/16.9 Wh,
   nominal 3.87 V, **charge cutoff 4.45 V**. Schematic power notes corrected
   from 3.0–4.2 V: charger MPN must support programmable 4.45 V charge (not
@@ -94,7 +173,7 @@ BOM re-exported (bom.xml + bom.csv).
   not yet re-exported — KiCad was not present in the VM that morning and
   the apt reinstall hung; re-export on next KiCad session.
 
-## Next steps
+### Next steps
 1. Donor arrives → capture blocking measurements (outline, connectors,
    display, controls, battery, antennas, microSD edge, z-height).
 2. Get RK3576 module pinout doc (Seeed lead) → replace SoM block pins with
@@ -107,7 +186,7 @@ BOM re-exported (bom.xml + bom.csv).
    stackup (MIPI 90–100Ω diff, USB 90Ω diff, RF 50Ω), Gerber/BOM/CPL export
    for PCBWay. Nothing ordered without Jose's explicit go-ahead.
 
-## MPN + footprint pass (2026-12-16)
+### MPN + footprint pass (2026-12-16)
 Jose has KiCad 10.0 on his MacBook; we do design here and send updated zips
 (`~/workspace/your_files/portal-carrier-kicad.zip`). KiCad 7 files migrate on
 open in KiCad 10 (accept + save).
@@ -150,7 +229,7 @@ display/controls FPCs + battery connector [DONOR], antenna feed [DONOR].
 116 nets, 80 components (3rd antenna block now in). bom.csv regenerated
 with MPN column.
 
-## Starter PCB layout for 3D viewing (2026-12-16)
+### Starter PCB layout for 3D viewing (2026-12-16)
 `portal-carrier.kicad_pcb` created via pcbnew Python API (`generate_pcb.py`)
 so Jose can open the PCB editor in KiCad 10 and press **Alt+3** for the 3D
 viewer. **This is a placement/3D starter, NOT a manufacturable board:**
@@ -174,7 +253,7 @@ viewer. **This is a placement/3D starter, NOT a manufacturable board:**
 - Validated: pcbnew reload OK (65 footprints, bbox 220×50 mm placeholder),
   top-view PDF/SVG exported (`portal-carrier-pcb-top.pdf/.svg`).
 
-## Connector positions estimated from photos (2026-12-16)
+### Connector positions estimated from photos (2026-12-16)
 Per Jose: connectors must sit at correct/estimated positions from his photos.
 Placement revised in `generate_pcb.py` — **proportional estimates on the
 220×50 placeholder outline, NOT measurements**; every item labeled
